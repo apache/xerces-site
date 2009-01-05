@@ -1,0 +1,83 @@
+<?xml version="1.0"?>
+<!--
+ * Licensed to the Apache Software Foundation (ASF) under one or more
+ * contributor license agreements.  See the NOTICE file distributed with
+ * this work for additional information regarding copyright ownership.
+ * The ASF licenses this file to You under the Apache License, Version 2.0
+ * (the "License"); you may not use this file except in compliance with
+ * the License.  You may obtain a copy of the License at
+ * 
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ * 
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+-->
+<!DOCTYPE document PUBLIC "-//APACHE//DTD Documentation V2.0//EN" "http://forrest.apache.org/dtd/document-v20.dtd">
+<document> 
+  <header> 
+    <title>The Apache Xerces Project - Code Repositories</title> 
+  </header> 
+  <body> 
+
+    <section id="web-access">
+      <title>Web Access to the Repositories</title>
+      <p>The <em>Apache Xerces Project</em> uses Subversion (SVN) as version control tool.</p>
+      <p>You can browse the repositories belonging to the Xerces project via the web:</p>
+      <ul>
+        <li>
+          Apache Xerces C++: <a class="fork" href="http://svn.apache.org/viewvc/xerces/c/">http://svn.apache.org/viewvc/xerces/c/</a> (SVN repository)
+        </li>
+        <li>
+          Apache Xerces2 Java: <a class="fork" href="http://svn.apache.org/viewvc/xerces/java/">http://svn.apache.org/viewvc/xerces/java/</a> (SVN repository)
+        </li>
+        <li>
+          Apache Xerces Perl: <a class="fork" href="http://svn.apache.org/viewvc/xerces/xerces-p/">http://svn.apache.org/viewvc/xerces/xerces-p/</a> (SVN repository)
+        </li>
+        <li>
+          Apache XML Commons: <a class="fork" href="http://svn.apache.org/viewvc/xml/commons/">http://svn.apache.org/viewvc/xml/commons/</a> (SVN repository)
+        </li>
+        <li>
+          Apache Xerces Website: <a class="fork" href="http://svn.apache.org/viewvc/xerces/site/">http://svn.apache.org/viewvc/xerces/site/</a> (SVN repository)
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <title>Access the Source Tree</title>
+      <p>
+        So, you've decided that you need access to the source tree to see the latest and
+        greatest code. There are two different forms of SVN access. The first is 
+        <code>anonymous</code> and anybody can use it. The second requires that you  
+        have a login to the development server. If you don't know what this 
+        means, join the mailing list and find out.
+      </p>
+      <section>
+        <title>Anonymous (read-only) SVN access</title>
+        <p>
+          Anyone can checkout source code from our anonymous SVN server. To do so,
+          simply use the following commands (if you are using a GUI SVN client, 
+          configure it appropriately):
+        </p>
+        <p>For <strong>Apache Xerces C++</strong>:</p>
+        <source>svn co http://svn.apache.org/repos/asf/xerces/c/trunk</source>
+        <p>For <strong>Apache Xerces2 Java</strong>:</p>
+        <source>svn co http://svn.apache.org/repos/asf/xerces/java/trunk</source>
+        <p>For <strong>Apache Xerces Perl</strong>:</p>
+        <source>svn co http://svn.apache.org/repos/asf/xerces/xerces-p/trunk</source>
+        <p>For <strong>Apache XML Commons</strong>:</p>
+        <source>svn co http://svn.apache.org/repos/asf/xml/commons/trunk</source>
+        <p>For <strong>Apache Xerces Website</strong>:</p>
+        <source>svn co http://svn.apache.org/repos/asf/xerces/site/trunk</source>
+        <p>
+          You can find additional information for setting up SVN access on the 
+          <a href="http://www.apache.org/dev/version-control.html">Version Control FAQ</a>.
+        </p>
+        <note>Committers need to replace "<code>http</code>" with "<code>https</code>"
+        and then log in so they can gain write access!</note>
+      </section>
+    </section>
+  </body> 
+</document>

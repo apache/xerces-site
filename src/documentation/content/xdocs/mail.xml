@@ -1,0 +1,262 @@
+<?xml version="1.0"?>
+<!--
+ * Licensed to the Apache Software Foundation (ASF) under one or more
+ * contributor license agreements.  See the NOTICE file distributed with
+ * this work for additional information regarding copyright ownership.
+ * The ASF licenses this file to You under the Apache License, Version 2.0
+ * (the "License"); you may not use this file except in compliance with
+ * the License.  You may obtain a copy of the License at
+ * 
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ * 
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+-->
+<!DOCTYPE document PUBLIC "-//APACHE//DTD Documentation V2.0//EN" "http://forrest.apache.org/dtd/document-v20.dtd">
+<document>
+  <header>
+    <title>The Apache Xerces Project - Mailing Lists</title>
+  </header>
+  <body>
+    <p>
+      Every volunteer project obtains its strength from the people involved in 
+      it. Mailing lists provide a simple and effective communication 
+      mechanism.
+    </p>
+    <p>
+      You are welcome to join any of these mailing lists (or all of them if 
+      you wish). You can choose to lurk, or actively participate. It's up to 
+      you. Before you join these lists, you may want to look over the resources 
+      in the <a href="site:ref">Reference Library</a> section.  As with any 
+      mailing list, you should probably read any FAQ postings or simply read a 
+      sampling of postings on the list before posting your first question.
+    </p>
+    <section id="usage">
+      <title>Usage Notes</title>
+      <p>
+        Archives are generally named after the project they're about (duh!) 
+        with a suffix that denotes the subjects covered.  Common suffixes are:
+      </p>
+      <ul>
+        <li>
+          <code>*-dev</code> Developer list - for technical questions about 
+          the product, code patches, bug submissions about advanced functionality, etc.
+        </li>
+        <li>
+          <code>*-users</code> Users list - for general usage questions
+          about the product from an end-users perspective
+        </li>
+        <li>
+          <code>*-commits</code> commit list - this is a read-only list that 
+          sends out email with details of all changes to that project's CVS, SVN or Wiki repository
+        </li>
+      </ul>
+      <p>
+        The ezmlm mailing list controller accepts commands by sending emails 
+        to <code>&lt;listname&gt;-command</code>, generally like the following:
+      </p>
+      <ul>
+        <li>
+          <code>*-subscribe</code> Subscribe your current email address to the list
+        </li>
+        <li>
+          <code>*-unsubscribe</code> UnSubscribe your <strong>current</strong> email address from the list
+        </li>
+        <li>
+        <code>*-help</code> get Help on mailing list commands
+        </li>
+      </ul>
+      <note label="Example">
+        If you want to unsubscribe from the Xerces General 
+        mailing list you send an empty mail to <code>general-unsubscribe@xerces.apache.org</code>.
+      </note>
+    </section>
+    <section id="public_archives">
+      <title>Public Archives</title>
+      <p>
+        Archives of all public mailing lists can be found here:
+      </p>
+      <ul>
+        <li><a class="fork" href="http://mail-archives.apache.org/mod_mbox/">http://mail-archives.apache.org/mod_mbox/</a> (mod_mbox archives)</li>
+        <li><a class="fork" href="http://xerces.apache.org/mail/">http://xerces.apache.org/mail/</a> (gzipped mbox files)</li>
+        <li>
+          Some lists are also available from 
+          <a class="fork" href="http://marc.info/">http://marc.info/</a>,
+          <a class="fork" href="http://www.mail-archive.com/">The Mail Archive</a>,
+          <a class="fork" href="http://www.gmane.com/">GMANE</a>,
+          <a class="fork" href="http://www.nabble.com/Xml-Graphics-f307.html">Nabble</a> and
+          <a class="fork" href="http://xerces.markmail.org/">MarkMail</a>.
+        </li>
+      </ul>
+    </section>
+    <section id="xerces-general">
+      <title>The Xerces General Discussion List</title>
+      <p>
+        <em>Low Traffic</em>
+        <a class="fork" href="mailto:general-subscribe@xerces.apache.org">Subscribe</a>
+        <a class="fork" href="mailto:general-unsubscribe@xerces.apache.org">Unsubscribe</a>
+      </p>
+      <p>
+       This list is for issues that span across all xerces.apache.org projects, whether technical 
+       or organizational. Discussions about specific code bases should be redirected to one of the 
+       Xerces sub-project-specific lists below.
+      </p>
+      <p><strong>Archives:</strong></p>
+      <ul>
+        <li><a class="fork" href="http://mail-archives.apache.org/mod_mbox/xerces-general/">http://mail-archives.apache.org/mod_mbox/xerces-general/</a> (mod_mbox archives)</li>
+        <li><a class="fork" href="http://xerces.apache.org/mail/general/">http://xerces.apache.org/mail/general/</a> (gzipped mbox files)</li>
+        <li><a class="fork" href="http://xerces-general.markmail.org/">http://xerces-general.markmail.org/</a> (MarkMail archives)</li>
+      </ul>
+    </section>
+    <section id="xerces-c-user">
+      <title>The Xerces C++ Users List</title>
+      <p>
+        <em>Medium Traffic</em>
+        <a class="fork" href="mailto:c-users-subscribe@xerces.apache.org">Subscribe</a>
+        <a class="fork" href="mailto:c-users-unsubscribe@xerces.apache.org">Unsubscribe</a>
+      </p>
+      <p>
+       This is the list where users of the Xerces C++ XML parser 
+       can meet and discuss questions, raise issues, etc.
+      </p>
+      <p><strong>Archives:</strong></p>
+      <ul>
+        <li><a class="fork" href="http://mail-archives.apache.org/mod_mbox/xerces-c-users/">http://mail-archives.apache.org/mod_mbox/xerces-c-users/</a> (mod_mbox archives)</li>
+        <li><a class="fork" href="http://xerces.apache.org/mail/c-users/">http://xerces.apache.org/mail/c-users/</a> (gzipped mbox files)</li>
+        <li><a class="fork" href="http://xerces-c-users.markmail.org/">http://xerces-c-users.markmail.org/</a> (MarkMail archives)</li>
+      </ul>
+    </section>
+    <section id="xerces-c-dev">
+      <title>The Xerces C++ Developers List</title>
+      <p>
+        <em>Medium Traffic</em>
+        <a class="fork" href="mailto:c-dev-subscribe@xerces.apache.org">Subscribe</a>
+        <a class="fork" href="mailto:c-dev-unsubscribe@xerces.apache.org">Unsubscribe</a>
+      </p>
+      <p>
+       This is the list where participating developers of the Xerces C++ XML 
+       parser meet and discuss issues, code changes/additions, etc. This list currently
+       also discusses the COM bindings to the Xerces C++ parser as well. The Perl
+       binding now has a separate mailing list (see below).
+      </p>
+      <p><strong>Archives:</strong></p>
+      <ul>
+        <li><a class="fork" href="http://mail-archives.apache.org/mod_mbox/xerces-c-dev/">http://mail-archives.apache.org/mod_mbox/xerces-c-dev/</a> (mod_mbox archives)</li>
+        <li><a class="fork" href="http://xerces.apache.org/mail/c-dev/">http://xerces.apache.org/mail/c-dev/</a> (gzipped mbox files)</li>
+        <li><a class="fork" href="http://xerces-c-dev.markmail.org/">http://xerces-c-dev.markmail.org/</a> (MarkMail archives)</li>
+      </ul>
+    </section>
+    <section id="xerces-j-user">
+      <title>The Xerces Java Users List</title>
+      <p>
+        <em>Medium Traffic</em>
+        <a class="fork" href="mailto:j-users-subscribe@xerces.apache.org">Subscribe</a>
+        <a class="fork" href="mailto:j-users-unsubscribe@xerces.apache.org">Unsubscribe</a>
+      </p>
+      <p>
+       This is the list where users of the Xerces Java XML parser 
+       can meet and discuss questions, raise issues, etc.
+      </p>
+      <p><strong>Archives:</strong></p>
+      <ul>
+        <li><a class="fork" href="http://mail-archives.apache.org/mod_mbox/xerces-j-users/">http://mail-archives.apache.org/mod_mbox/xerces-j-users/</a> (mod_mbox archives)</li>
+        <li><a class="fork" href="http://xerces.apache.org/mail/j-users/">http://xerces.apache.org/mail/j-users/</a> (gzipped mbox files)</li>
+        <li><a class="fork" href="http://xerces-j-users.markmail.org/">http://xerces-j-users.markmail.org/</a> (MarkMail archives)</li>
+      </ul>
+    </section>
+    <section id="xerces-j-dev">
+      <title>The Xerces Java Developers List</title>
+      <p>
+        <em>Medium Traffic</em>
+        <a class="fork" href="mailto:j-dev-subscribe@xerces.apache.org">Subscribe</a>
+        <a class="fork" href="mailto:j-dev-unsubscribe@xerces.apache.org">Unsubscribe</a>
+      </p>
+      <p>
+       This is the list where participating developers of the Xerces Java XML 
+       parser meet and discuss issues, code changes/additions, etc.
+      </p>
+      <p><strong>Archives:</strong></p>
+      <ul>
+        <li><a class="fork" href="http://mail-archives.apache.org/mod_mbox/xerces-j-dev/">http://mail-archives.apache.org/mod_mbox/xerces-j-dev/</a> (mod_mbox archives)</li>
+        <li><a class="fork" href="http://xerces.apache.org/mail/j-dev/">http://xerces.apache.org/mail/j-dev/</a> (gzipped mbox files)</li>
+        <li><a class="fork" href="http://xerces-j-dev.markmail.org/">http://xerces-j-dev.markmail.org/</a> (MarkMail archives)</li>
+      </ul>
+    </section>
+    <section id="xerces-p-dev">
+      <title>The Xerces Perl Developers List</title>
+      <p>
+        <em>Low Traffic</em>
+        <a class="fork" href="mailto:p-dev-subscribe@xerces.apache.org">Subscribe</a>
+        <a class="fork" href="mailto:p-dev-unsubscribe@xerces.apache.org">Unsubscribe</a>
+      </p>
+      <p>
+       This is the list where participating developers of the Xerces Perl binding for XML
+       parsing meet and discuss issues, code changes/additions, etc.
+      </p>
+      <p><strong>Archives:</strong></p>
+      <ul>
+        <li><a class="fork" href="http://mail-archives.apache.org/mod_mbox/xerces-p-dev/">http://mail-archives.apache.org/mod_mbox/xerces-p-dev/</a> (mod_mbox archives)</li>
+        <li><a class="fork" href="http://xerces.apache.org/mail/p-dev/">http://xerces.apache.org/mail/p-dev/</a> (gzipped mbox files)</li>
+        <li><a class="fork" href="http://xerces-p-dev.markmail.org/">http://xerces-p-dev.markmail.org/</a> (MarkMail archives)</li>
+      </ul>
+    </section>
+    <section id="xerces-commits">
+      <title>The Xerces Commits List</title>
+      <p>
+        <em>Medium Traffic</em>
+        <a class="fork" href="mailto:commits-subscribe@xerces.apache.org">Subscribe</a>
+        <a class="fork" href="mailto:commits-unsubscribe@xerces.apache.org">Unsubscribe</a>
+      </p>
+      <p>
+       This is a read-only list that sends out e-mail notifications with details of all commits to the 
+       Apache Xerces Java, Xerces C++ and Xerces Perl code repositories as well as notifications for
+       updates to the Xerces Wiki.
+      </p>
+      <p><strong>Archives:</strong></p>
+      <ul>
+        <li><a class="fork" href="http://mail-archives.apache.org/mod_mbox/xerces-commits/">http://mail-archives.apache.org/mod_mbox/xerces-commits/</a> (mod_mbox archives)</li>
+        <li><a class="fork" href="http://xerces.apache.org/mail/commits/">http://xerces.apache.org/mail/commits/</a> (gzipped mbox files)</li>
+        <li><a class="fork" href="http://xerces-commits.markmail.org/">http://xerces-commits.markmail.org/</a> (MarkMail archives)</li>
+      </ul>
+    </section>
+    <section id="xml-commons-dev">
+	    <title>The XML Commons Developers List</title>
+	    <p>
+		    <em>Low Traffic</em>
+		    <a class="fork" href="mailto:commons-dev-subscribe@xml.apache.org">Subscribe</a>
+        <a class="fork" href="mailto:commons-dev-unsubscribe@xml.apache.org">Unsubscribe</a>
+	    </p>
+	    <p>
+		   This is the list for those interested and involved with the active development 
+		   of the XML Commons sub-project.
+		  </p>
+		  <p><strong>Archives:</strong></p>
+      <ul>
+        <li><a class="fork" href="http://mail-archives.apache.org/mod_mbox/xml-commons-dev/">http://mail-archives.apache.org/mod_mbox/xml-commons-dev/</a> (mod_mbox archives)</li>
+        <li><a class="fork" href="http://xml.apache.org/mail/commons-dev/">http://xml.apache.org/mail/commons-dev/</a> (gzipped mbox files)</li>
+        <li><a class="fork" href="http://xml-commons-dev.markmail.org/">http://xml-commons-dev.markmail.org/</a> (MarkMail archives)</li>
+      </ul>
+	  </section>
+    <section id="xml-commons-commits">
+	    <title>The XML Commons Commits List</title>
+	    <p>
+		    <em>Low Traffic</em>
+		    <a class="fork" href="mailto:commons-cvs-subscribe@xml.apache.org">Subscribe</a>
+        <a class="fork" href="mailto:commons-cvs-unsubscribe@xml.apache.org">Unsubscribe</a>
+	    </p>
+	    <p>
+	     This is a read-only list that sends out e-mail notifications with details of all commits to the 
+	     XML Commons code repository.
+		  </p>
+		  <p><strong>Archives:</strong></p>
+      <ul>
+        <li><a class="fork" href="http://mail-archives.apache.org/mod_mbox/xml-commons-cvs/">http://mail-archives.apache.org/mod_mbox/xml-commons-cvs/</a> (mod_mbox archives)</li>
+        <li><a class="fork" href="http://xml.apache.org/mail/commons-cvs/">http://xml.apache.org/mail/commons-cvs/</a> (gzipped mbox files)</li>
+        <li><a class="fork" href="http://xml-commons-cvs.markmail.org/">http://xml-commons-cvs.markmail.org/</a> (MarkMail archives)</li>
+      </ul>
+	  </section>
+  </body>
+</document>

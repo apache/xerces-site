@@ -1,0 +1,104 @@
+<?xml version="1.0"?>
+<!--
+ * Licensed to the Apache Software Foundation (ASF) under one or more
+ * contributor license agreements.  See the NOTICE file distributed with
+ * this work for additional information regarding copyright ownership.
+ * The ASF licenses this file to You under the Apache License, Version 2.0
+ * (the "License"); you may not use this file except in compliance with
+ * the License.  You may obtain a copy of the License at
+ * 
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ * 
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+-->
+<!DOCTYPE document PUBLIC "-//APACHE//DTD Documentation V2.0//EN" "http://forrest.apache.org/dtd/document-v20.dtd">
+<document> 
+  <header> 
+    <title>The Apache Xerces Project - Community</title> 
+    <notice></notice>
+    <abstract></abstract> 
+  </header> 
+  <body> 
+
+    <section id="WhoWeAre">
+      <title>Who We Are</title>
+      <p>
+        The <em>Apache Xerces Project</em> operates on a meritocracy: the more you do, 
+        the more responsibility you can obtain. This page lists all of the people who have gone the 
+        extra mile and are Committers or members of the Project Management Committee. If you would 
+        like to get involved, the first step is to join the <a href="site:mail">community mailing lists</a>
+        for the project(s) which interest you.</p>
+      <p>
+        We ask that you please do not send us e-mails privately asking for support. We are non-paid 
+        volunteers who help out with the project and we do not necessarily have the time or energy to 
+        help people on an individual basis. Instead, we have set up mailing lists which often contain 
+        hundreds of individuals who will help answer detailed requests for help. The benefit of using 
+        mailing lists over private communication is that it is a shared resource where others can also 
+        learn from common mistakes and as a community we all grow together.</p>
+    </section>
+
+    <section id="PMC">
+      <title>Apache Xerces Project - Project Management Committee (PMC)</title>
+        <ul>
+          <li><a href="mailto:cargilld@ca.ibm.com">David Cargill</a></li>
+          <li><a href="mailto:andy@cyberneko.net">Andy Clark</a> (ASF Member) </li>
+          <li><a href="mailto:mrglavas@ca.ibm.com">Michael Glavassevich</a> (ASF Member)</li>
+          <li><a href="mailto:neilg@ca.ibm.com">Neil Graham</a> (ASF Member)</li>
+          <li><a href="mailto:boris@codesynthesis.com">Boris Kolpackov</a></li>
+          <li><a href="mailto:berin@wingsofhermes.org">Berin Lautenbach</a> (ASF Member)</li>
+          <li><a href="mailto:amassari@datadirect.com">Alberto Massari</a></li>
+          <li><a href="mailto:gareth@we7.com">Gareth Reakes</a> (PMC Chair)</li>
+          <li><a href="mailto:jason.e.stewart@gmail.com">Jason Stewart</a></li>
+        </ul>
+        <note>
+          If you need to get into contact with the Apache Xerces PMC and require confidentiality,
+          send your mail to <a href="mailto:private@xerces.apache.org"><code>private@xerces.apache.org</code></a>.
+          Otherwise, please send your mail to <a href="mailto:general@xerces.apache.org"><code>general@xerces.apache.org</code></a>.
+          If you want to ask a question about one of the Xerces project's products, please send your mail
+          to the respective <a href="site:mail">user mailing list</a>.
+        </note>
+    </section>
+    
+    <section id="Committers">
+      <title>Apache Xerces Project - Committers</title>
+        <ul>
+          <li><em>Neeraj Bajaj</em> (Xerces Java)</li>
+          <li><em>James Berry</em> (Xerces C++)</li>
+          <li><em>David Bertoni</em> (Xerces C++)</li>
+          <li><em>David Cargill</em> (Xerces C++)</li>
+          <li><em>Andy Clark</em> (Xerces Java)</li>
+          <li><em>David Crossley</em> (XML Commons)</li>
+          <li><em>Shane Curcuru</em> (XML Commons)</li>
+          <li><em>Neil Delima</em> (Xerces Java)</li>
+          <li><em>Sandy Gao</em> (Xerces Java)</li>
+          <li><em>Michael Glavassevich</em> (Xerces Java, XML Commons)</li>
+          <li><em>Neil Graham</em> (Xerces C++, Xerces Java, XML Commons)</li>
+          <li><em>Kohsuke Kawaguchi</em> (Xerces Java)</li>
+          <li><em>Boris Kolpackov</em> (Xerces C++)</li>
+          <li><em>Elena Litani</em> (Xerces Java)</li>
+          <li><em>Jeremias M&auml;rki</em> (XML Commons)</li>
+          <li><em>Alberto Massari</em> (Xerces C++)</li>
+          <li><em>Cameron McCormack</em> (XML Commons)</li>
+          <li><em>Peter McCracken</em> (Xerces Java)</li>
+          <li><em>Khaled Noaman</em> (Xerces C++, Xerces Java)</li>
+          <li><em>Ankit Pasricha</em> (Xerces Java)</li>
+          <li><em>Vitaly Prapirny</em> (Xerces C++)</li>
+          <li><em>Venugopal Rao K</em> (Xerces Java)</li>
+          <li><em>Gareth Reakes</em> (Xerces C++)</li>
+          <li><em>John Snelson</em> (Xerces C++)</li>
+          <li><em>Jason Stewart</em> (Xerces C++, Xerces Perl)</li>
+          <li><em>Norman Walsh</em> (XML Commons)</li>
+        </ul>
+    </section>
+    
+    <section id="Acknowledgements">
+      <title>Acknowledgements</title>
+      <p>Special thanks to Ashley Morgan for contributing the Xerces logo.</p>
+    </section>
+
+  </body> 
+</document>

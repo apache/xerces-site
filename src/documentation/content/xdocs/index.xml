@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+ * Licensed to the Apache Software Foundation (ASF) under one or more
+ * contributor license agreements.  See the NOTICE file distributed with
+ * this work for additional information regarding copyright ownership.
+ * The ASF licenses this file to You under the Apache License, Version 2.0
+ * (the "License"); you may not use this file except in compliance with
+ * the License.  You may obtain a copy of the License at
+ * 
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ * 
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+-->
+<!DOCTYPE document PUBLIC "-//APACHE//DTD Documentation V2.0//EN" "http://forrest.apache.org/dtd/document-v20.dtd">
+<document> 
+  <header> 
+    <title>The Apache Xerces Project - xerces.apache.org</title> 
+  </header> 
+  <body> 
+    <section>
+      <title>Welcome to the Apache Xerces Project</title>
+      <p>The <em>Apache Xerces Project</em> is responsible for software
+        licensed to the <a href="http://www.apache.org/">Apache Software Foundation</a>
+        intended for the creation and maintenance of:</p>
+        <ul>
+          <li>XML parsers</li>
+          <li>related software components</li>
+        </ul>
+    </section>
+    <section>
+      <title>Apache Xerces Project - Current Projects</title>
+      <p>The <em>Apache Xerces Project</em> currently consists of the following sub-projects, each focused on the development of XML parsers 
+      and related components in various languages:</p>
+      <ul>
+        <li><em><a href="ext:xerces-c">Apache Xerces C++</a></em> - A processor for parsing, validating, serializing and manipulating XML, written in C++</li>
+        <li><em><a href="ext:xerces2-j">Apache Xerces2 Java</a></em> - A processor for parsing, validating, serializing and manipulating XML, written in Java</li>
+        <li><em><a href="ext:xerces-p">Apache Xerces Perl</a></em> - A processor for parsing, validating, serializing and manipulating XML, written in Perl</li>
+        <li><em><a href="ext:xml-commons">Apache XML Commons</a></em> - A collection of XML components and utilities, including a catalog resolver and various XML APIs</li>
+      </ul>
+      <section id="xerces-c">
+        <title>Apache Xerces C++</title>
+        <p><script type="text/javascript" src="http://www.ohloh.net/p/3465/widgets/project_users_logo.js"/></p>
+        <p>Xerces-C++ is a validating XML parser written in a portable subset of C++. Xerces-C++ makes it easy to give your application the ability to read 
+        and write XML data. A shared library is provided for parsing, generating, manipulating, and validating XML documents. Xerces-C++ is faithful to the XML 
+        1.0 and 1.1 recommendations and many associated standards.</p>
+        <p>The parser provides high performance, modularity, and scalability. Source code, samples and API documentation are provided with the parser. For 
+        portability, care has been taken to make minimal use of templates, no RTTI, and minimal use of #ifdefs.</p>
+        <p>Find out more about <a href="ext:xerces-c">Apache Xerces C++</a>.</p>
+      </section>
+      <section id="xerces2-j">
+        <title>Apache Xerces2 Java</title>
+        <p><script type="text/javascript" src="http://www.ohloh.net/p/3466/widgets/project_users_logo.js"/></p>
+        <p>Xerces2 Java is a library for parsing, validating and manipulating XML documents.</p>
+        <p>Xerces 2.x introduced the Xerces Native Interface (XNI), a complete framework for building parser components and configurations that is extremely 
+        modular and easy to program. XNI is merely an internal set of interfaces. There is no need for an XML application programmer to learn XNI if they only 
+        intend to interface to the Xerces2 parser using standard interfaces like JAXP, DOM, and SAX. Xerces developers and application developers that need more 
+        power and flexibility than that provided by the standard interfaces should read and understand XNI.</p>
+        <p>The latest version released, 2.9.1, provides support for the following standards and APIs:</p>
+        <ul>
+          <li>XML 1.0 (4th Edition)</li>
+          <li>Namespaces in XML 1.0 (2nd Edition)</li>
+          <li>XML 1.1 (2nd Edition)</li>
+          <li>Namespaces in XML 1.1 (2nd Edition)</li>
+          <li>W3C XML Schema 1.0 (2nd Edition)</li>
+          <li>XInclude 1.0 (2nd Edition)</li>
+          <li>OASIS XML Catalogs 1.1</li>
+          <li>SAX 2.0.2</li>
+          <li>DOM Level 3 Core, Load and Save</li>
+          <li>DOM Level 2 Core, Events, Traversal and Range</li>
+          <li>JAXP 1.3</li>
+        </ul>
+        <p>Find out more about <a href="ext:xerces2-j">Apache Xerces2 Java</a>.</p>
+      </section>
+      <section id="xerces-p">
+        <title>Apache Xerces Perl</title>
+        <p><script type="text/javascript" src="http://www.ohloh.net/p/12649/widgets/project_users_logo.js"/></p>
+        <p>XML::Xerces is the Perl API to the Apache project's Xerces XML parser. It is implemented using the Xerces C++ API, and it provides access to most of the 
+        C++ API from Perl. Because it is based on Xerces-C, XML::Xerces provides a validating XML parser that makes it easy to give your application the ability to 
+        read and write XML data. Classes are provided for parsing, generating, manipulating, and validating XML documents. XML::Xerces is faithful to the XML 1.0 
+        and 1.1 recommendations and associated standards (DOM levels 1, 2, and 3, SAX 1 and 2, Namespaces, and W3C XML Schema).</p>
+        <p>The parser provides high performance, modularity, and scalability, and provides full support for Unicode. XML::Xerces implements the vast majority of the 
+        Xerces-C++ API (if you notice any discrepancies please mail the list). The exception is some functions in the C++ API which either have better Perl counterparts 
+        (such as file I/O) or which manipulate internal C++ information that has no role in the Perl module. The majority of the API is created automatically using 
+        Simplified Wrapper Interface Generator (SWIG). However, care has been taken to make most method invocations natural to perl programmers, so a number of 
+        rough C++ edges have been smoothed over (See the Special Perl API Features section).</p>
+        <p>Find out more about <a href="ext:xerces-p">Apache Xerces Perl</a>.</p>
+      </section>
+      <section id="xml-commons">
+        <title>Apache XML Commons</title>
+        <p><script type="text/javascript" src="http://www.ohloh.net/p/5471/widgets/project_users_logo.js"/></p>
+        <p>Apache XML Commons provides an Apache-hosted set of SAX, DOM and JAXP interfaces for use in other xml-based projects. It is also home to the XML Commons 
+        Resolver, a component which can be used in a wide variety of XML parsing, processing and related programs to resolve various public or system identifiers into 
+        accessible URLs for use by your application. The resolver supports several catalog types for mapping, including OASIS XML, OASIS TR 9401 and XCatalog styles.</p>
+        <p>Find out more about <a href="ext:xml-commons">Apache XML Commons</a>.</p>
+      </section>
+    </section>
+  </body>
+</document>
