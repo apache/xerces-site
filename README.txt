@@ -1,8 +1,7 @@
-How to manage the XML Graphics website
-=========================================
+How to manage the Xerces website
+================================
 
-
-* Make sure you have Apache Forrest 0.7 installed.
+* Make sure you have Apache Forrest 0.8 installed.
    * FORREST_HOME must be set
    * PATH should have an entry to Forrest's bin directory so you can easily run Forrest.
 
@@ -16,5 +15,5 @@ How to manage the XML Graphics website
   mess of LF and CRLF line endings.)
   
 * When the site is uploaded to the SVN repository you need to "svn up" in the 
-  /www/xmlgraphics.apache.org directory on people.apache.org.
+  /www/xerces.apache.org directory on people.apache.org.
   Wait a few hours until the website is rsync'ed to the real web server.
