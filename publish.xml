@@ -20,7 +20,7 @@ This is the publishing file for ForrestBot.
 
 Running "ant -f publish.xml" will build the Xerces site and deploy it using SVN on xerces.apache.org.
 
-$Id: publish.xml 474340 2006-11-13 14:44:31Z jeremias $
+$Id$
 -->
 <project name="forrest-docs" default="main">
 
