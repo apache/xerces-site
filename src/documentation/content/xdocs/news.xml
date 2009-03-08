@@ -30,13 +30,13 @@
         <title>Xerces-C++ 3.0.1 released (19 February 2009)</title>
         <p>
          Xerces-C++ 3.0.1 is now available from the Xerces-C++
-		 <link href="ext:xerces-c">site</link>.
-		</p>
-		<p>
-		 This version is binary-compatible with Xerces-C++ 3.0.0 and contains the 
-		 following bug fixes and minor enhancements:
-		 <ul>
-		  <li>More robust handling of leading/trailing whitespaces (XERCESC-1838)</li>
+         <link href="ext:xerces-c">site</link>.
+        </p>
+        <p>
+         This version is binary-compatible with Xerces-C++ 3.0.0 and contains the 
+         following bug fixes and minor enhancements:
+         <ul>
+          <li>More robust handling of leading/trailing whitespaces (XERCESC-1838)</li>
           <li>Minor documentation updates, including a fix for XERCESC-1848</li>
           <li>Add --disable-rpath configure option</li>
           <li>Remove class name from method declaration (XERCESC-1850)</li>
@@ -47,8 +47,8 @@
           <li>Force Borland projects to use CRLF EOL</li>
           <li>The wrong constructor was called, causing a memory leak (XERCESC-1840)</li>
           <li>Fix memory leak (XERCESC-1834)</li>
-		 </ul>
-		</p>
+         </ul>
+        </p>
       </section>
       <section id="xerces-c-3.0.0">
         <title>Xerces-C++ 3.0.0 released (29 September 2008)</title>
