@@ -26,6 +26,30 @@
       <title>Project News</title>
       <p>Committers should feel free to update these pages with relevant
         news about their projects.</p>
+      <section id="xerces-c-3.0.1">
+        <title>Xerces-C++ 3.0.1 released (19 February 2009)</title>
+        <p>
+         Xerces-C++ 3.0.1 is now available from the Xerces-C++
+		 <link href="ext:xerces-c">site</link>.
+		</p>
+		<p>
+		 This version is binary-compatible with Xerces-C++ 3.0.0 and contains the 
+		 following bug fixes and minor enhancements:
+		 <ul>
+		  <li>More robust handling of leading/trailing whitespaces (XERCESC-1838)</li>
+          <li>Minor documentation updates, including a fix for XERCESC-1848</li>
+          <li>Add --disable-rpath configure option</li>
+          <li>Remove class name from method declaration (XERCESC-1850)</li>
+          <li>Fix a bug in the socket and winsock net accessors when a redirection 
+              response does not contain a "Location" header</li>
+          <li>Make XMLMutex use the correct MemoryManager when it closes its mutex</li>
+          <li>Documentation fixes (XERCESC-1841)</li>
+          <li>Force Borland projects to use CRLF EOL</li>
+          <li>The wrong constructor was called, causing a memory leak (XERCESC-1840)</li>
+          <li>Fix memory leak (XERCESC-1834)</li>
+		 </ul>
+		</p>
+      </section>
       <section id="xerces-c-3.0.0">
         <title>Xerces-C++ 3.0.0 released (29 September 2008)</title>
 		    <p>
