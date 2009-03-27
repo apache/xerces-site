@@ -32,6 +32,14 @@
         </ul>
     </section>
     <section>
+      <title>A Decade at the Apache Software Foundation</title>
+      <p><a href="http://www.apache.org/foundation/press/letter_2009_03_25.html"><img src="http://www.apache.org/images/10yearsASF_170x101.jpg"/></a></p>
+      <p>In November 2009, Xerces will celebrate ten years of life at the ASF (which is also celebrating its tenth anniversary). We've come a long way from the 
+         initial code donations in 1999, starting as a member of the <a href="http://xml.apache.org">XML project</a>, eventually becoming a top-level project 
+         in 2005, over the years creating new generations of Xerces Java and C++ within the community, with many releases and hopefully many more in the
+         years to come.</p>
+    </section>
+    <section>
       <title>Apache Xerces Project - Current Projects</title>
       <p>The <em>Apache Xerces Project</em> currently consists of the following sub-projects, each focused on the development of XML parsers 
       and related components in various languages:</p>
