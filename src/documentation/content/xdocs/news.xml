@@ -26,6 +26,30 @@
       <title>Project News</title>
       <p>Committers should feel free to update these pages with relevant
         news about their projects.</p>
+      <section id="xml-commons-external-1.4.01">
+        <title>XML Commons External 1.4.01 released (15 December 2009)</title>
+        <p>
+          This release updates the XML APIs to JAXP 1.4 and also introduces the StAX 1.0 and the Element
+          Traversal APIs. See the <link href="http://xml.apache.org/commons/changes.html">changelog</link>
+          for details.
+        </p>
+      </section>
+      <section id="xml-commons-external-1.3.05">
+        <title>XML Commons External 1.3.05 released (15 December 2009)</title>
+        <p>
+          This is a maintenance release of the JAXP 1.3 APIs which were included in Xerces-J 2.7.0 to
+          Xerces-J 2.9.1. See the <link href="http://xml.apache.org/commons/changes.html">changelog</link>
+          for details.
+        </p>
+      </section>
+      <section id="xml-commons-external-1.2.06">
+        <title>XML Commons External 1.2.06 released (15 December 2009)</title>
+        <p>
+          This is a maintenance release of the JAXP 1.2 APIs which were included in Xerces-J 2.6.2
+          and earlier. See the <link href="http://xml.apache.org/commons/changes.html">changelog</link>
+          for details.
+        </p>
+      </section>
       <section id="xerces-c-3.0.1">
         <title>Xerces-C++ 3.0.1 released (19 February 2009)</title>
         <p>
