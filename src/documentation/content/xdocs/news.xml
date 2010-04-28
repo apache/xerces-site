@@ -26,6 +26,17 @@
       <title>Project News</title>
       <p>Committers should feel free to update these pages with relevant
         news about their projects.</p>
+      <section id="xerces-c-3.1.1">
+        <title>Xerces-C++ 3.1.1 released (27 April 2010)</title>
+        <p>
+         Xerces-C++ 3.1.1 is now available from the Xerces-C++
+         <link href="ext:xerces-c">site</link>.
+        </p>
+        <p>
+         This version is a bug-fix release and is binary-compatible with Xerces-C++ 3.1.0.
+         It also adds project and solution files for Visual Studio 2010 (10.0).
+        </p>
+      </section>
       <section id="xerces-c-3.1.0">
         <title>Xerces-C++ 3.1.0 released (1 February 2010)</title>
         <p>
