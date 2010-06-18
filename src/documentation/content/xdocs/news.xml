@@ -26,6 +26,20 @@
       <title>Project News</title>
       <p>Committers should feel free to update these pages with relevant
         news about their projects.</p>
+      <section id="xerces-j-2.10.0">
+        <title>Xerces-J 2.10.0 released (18 June 2010)</title>
+        <p>
+         Xerces-J 2.10.0 is now available from the Xerces-J
+         <link href="ext:xerces2-j">site</link>.
+        </p>
+        <p>
+         This release introduces experimental support for the XML Schema 1.1 Structures and Datatypes (December 2009) Working Drafts. It also
+         contains an implementation of the parser related portions of JAXP 1.4, including partial support for StAX 1.0 (javax.xml.stream.events
+         only) and a complete implementation of the DOM Element Traversal API. It contains fixes for several bugs which were present in 
+         Xerces-J 2.9.1, as well as a few other enhancements and performance improvements. For the complete list of changes see 
+         <link href="http://xerces.apache.org/xerces2-j/releases.html">here</link>.
+        </p>
+      </section>
       <section id="xerces-c-3.1.1">
         <title>Xerces-C++ 3.1.1 released (27 April 2010)</title>
         <p>
@@ -148,7 +162,7 @@
           </p>
           <p>
             This release fixes several bugs which were present in Xerces-J 2.9.0. It also includes a few minor enhancements 
-            and performance improvements. for the complete list of changes see <link href="http://xerces.apache.org/xerces2-j/releases.html">here</link>.
+            and performance improvements. For the complete list of changes see <link href="http://xerces.apache.org/xerces2-j/releases.html">here</link>.
           </p>
       </section>
       <section id="xerces-c-2.8.0">
