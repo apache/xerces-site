@@ -83,6 +83,7 @@ See http://forrest.apache.org/docs/linking.html for more info
     </issues.apache.org>
     <archive.apache.org href="http://archive.apache.org/">
       <archive-xerces href="dist/xerces/"/>
+      <archive-xml href="dist/xml/"/>
     </archive.apache.org>
   </external-refs>
 
