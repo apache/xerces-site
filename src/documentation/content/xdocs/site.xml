@@ -40,12 +40,14 @@ See http://forrest.apache.org/docs/linking.html for more info
     <download_html href="mirrors.html"/><!-- so the page is part of a tab -->
     <participate label="Get Involved" href="participate.html" description="Get Involved"/>
     <team label="Who We Are" href="team.html" description="The Apache Xerces Project Team"/>
+    <asf-license label="License" href="http://www.apache.org/licenses/" description="ASF License Information"/>
     <legal label="Legal Stuff" href="legal.html" description="Legalities"/>
     <mail label="Mailing Lists" href="mail.html" description="Information on Mailing Lists"/>
     <repo label="Code Repositories" href="repo.html" description="Information on Code Repositories"/>
     <ref label="Reference" href="library.html" description="Reference Library"/>
-    <asf-sponsorship label="ASF Sponsorship Program" href="http://www.apache.org/foundation/sponsorship.html"/>"
-    <asf-thanks label="ASF Thanks" href="http://www.apache.org/foundation/thanks.html"/>"
+    <asf-security label="Security" href="http://www.apache.org/security/" description="Please report vulnerabilities via ASF Security"/>
+    <asf-sponsorship label="Sponsorship" href="http://www.apache.org/foundation/sponsorship.html" description="ASF Sponsorship Program"/>
+    <asf-thanks label="Thanks" href="http://www.apache.org/foundation/thanks.html" description="ASF Thanks"/>
   </about>
   
   <local-projects label="Local Projects">
