@@ -26,6 +26,20 @@
       <title>Project News</title>
       <p>Committers should feel free to update these pages with relevant
         news about their projects.</p>
+      <section id="xerces-j-2.11.0">
+        <title>Xerces-J 2.11.0 released (30 November 2010)</title>
+        <p>
+         Xerces-J 2.11.0 is now available from the Xerces-J
+         <link href="ext:xerces2-j">site</link>.
+        </p>
+        <p>
+         This release expands on Xerces' experimental support for XML Schema 1.1 by providing implementations for the simplified
+         complex type restriction rules (also known as subsumption), xs:override and a few other XML Schema 1.1 features. Xerces-J
+         2.11.0 also introduces experimental support for XML Schema Component Designators (SCD). It fixes several bugs which were
+         present in Xerces-J 2.10.0 and also includes a few other minor enhancements. For the complete list of changes see 
+         <link href="http://xerces.apache.org/xerces2-j/releases.html">here</link>.
+        </p>
+      </section>
       <section id="xerces-j-2.10.0">
         <title>Xerces-J 2.10.0 released (18 June 2010)</title>
         <p>
