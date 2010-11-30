@@ -350,9 +350,9 @@ which will be used to configure the chosen Forrest skin.
       <height>31</height>
     </credit>
     <credit box-location="alt2">
-      <name>ApacheCon North America 2010</name>
-      <url>http://na.apachecon.com/c/acna2010/</url>
-      <image>http://apache.org/ads/ApacheCon/2010-na-125x125.png</image>
+      <name>ApacheCon</name>
+      <url>http://www.apache.org/events/current-event.html</url>
+      <image>http://www.apache.org/events/current-event-125x125.png</image>
       <width>125</width>
       <height>125</height>
     </credit>
