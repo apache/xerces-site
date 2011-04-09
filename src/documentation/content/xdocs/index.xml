@@ -32,17 +32,6 @@
         </ul>
     </section>
     <section>
-      <title>Google Summer of Code (GSoC) 2011</title>
-      <p>The ASF is participating again this year in <a href="http://code.google.com/soc/">Google Summer of Code</a>. It is a great opportunity for 
-         students to get involved in the development of open source software. Xerces has participated the last five years and we're looking 
-         forward to mentor students again in 2011. The application period begins on March 28th (at 
-         <a href="http://www.timeanddate.com/worldclock/fixedtime.html?month=3&amp;day=28&amp;year=2011&amp;hour=19&amp;min=0&amp;sec=0&amp;p1=0">19:00 UTC</a>)
-         and ends on April 8th (at 
-         <a href="http://www.timeanddate.com/worldclock/fixedtime.html?month=4&amp;day=8&amp;year=2011&amp;hour=19&amp;min=0&amp;sec=0&amp;p1=0">19:00 UTC</a>). 
-         Potential project ideas are available in <a href="http://s.apache.org/gsoc2011tasks">JIRA</a>. If you're a student interested in any of these projects
-         or have project ideas of your own we'd like to hear from you on the <a href="site:mail">mailing lists</a>.</p>
-    </section>
-    <section>
       <title>A Decade at the Apache Software Foundation</title>
       <p><a href="http://www.apache.org/foundation/press/letter_2009_03_25.html"><img src="http://www.apache.org/images/10yearsASF_170x101.jpg"/></a></p>
       <p>In November 2009, Xerces celebrated ten years of life at the ASF (which also celebrated its tenth anniversary). We've come a long way from the 
