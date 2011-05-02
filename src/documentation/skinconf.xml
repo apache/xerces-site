@@ -93,6 +93,12 @@ which will be used to configure the chosen Forrest skin.
   <year>1999-2011</year>
   <vendor>The Apache Software Foundation.</vendor>
   <copyright-link>http://www.apache.org/licenses/</copyright-link>
+  
+  <!-- Optional text trademark statement below the copyright statement -->
+  <trademark-statement>
+    Apache Xerces, Xerces, Apache, the Apache feather logo, and the Apache Xerces
+    logo are trademarks of The Apache Software Foundation.
+  </trademark-statement> 
 
   <!-- Some skins use this to form a 'breadcrumb trail' of links.
     Use location="alt" to move the trail to an alternate location
