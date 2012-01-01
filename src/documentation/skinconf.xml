@@ -90,7 +90,7 @@ which will be used to configure the chosen Forrest skin.
   <favicon-url>favicon.ico</favicon-url>
 
   <!-- The following are used to construct a copyright statement -->
-  <year>1999-2011</year>
+  <year>1999-2012</year>
   <vendor>The Apache Software Foundation.</vendor>
   <copyright-link>http://www.apache.org/licenses/</copyright-link>
   
