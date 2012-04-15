@@ -77,7 +77,7 @@ See http://forrest.apache.org/docs/linking.html for more info
       <xerces-j href="xerces-j/"/>
       <xerces2-j href="xerces2-j/"/>
       <xerces-p href="xerces-p/"/>
-      <xml-commons href="http://xml.apache.org/commons/"/>
+      <xml-commons href="xml-commons/"/>
     </xerces.apache.org>
     <www.apache.org href="http://www.apache.org/"/>
     <issues.apache.org href="https://issues.apache.org/">
