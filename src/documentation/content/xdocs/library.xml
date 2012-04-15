@@ -97,6 +97,8 @@
 		      <li><a href="http://www.w3.org/TR/xmlschema-0/">XML Schema 1.0 Part 0: Primer</a></li>
 		      <li><a href="http://www.w3.org/TR/xmlschema-1/">XML Schema 1.0 Part 1: Structures</a></li>
 		      <li><a href="http://www.w3.org/TR/xmlschema-2/">XML Schema 1.0 Part 2: Datatypes</a></li>
+              <li><a href="http://www.w3.org/TR/xmlschema11-1/">XML Schema 1.1 Part 1: Structures</a></li>
+              <li><a href="http://www.w3.org/TR/xmlschema11-2/">XML Schema 1.1 Part 2: Datatypes</a></li>
 	      </ul>
 	      </li>
 	      <li><strong>W3C DOM</strong>: <a href="http://www.w3.org/DOM/DOMTR">DOM L1, L2 and L3 specifications</a></li>
