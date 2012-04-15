@@ -37,7 +37,7 @@
           Apache Xerces Perl: <a class="fork" href="http://svn.apache.org/viewvc/xerces/xerces-p/">http://svn.apache.org/viewvc/xerces/xerces-p/</a> (SVN repository)
         </li>
         <li>
-          Apache XML Commons: <a class="fork" href="http://svn.apache.org/viewvc/xml/commons/">http://svn.apache.org/viewvc/xml/commons/</a> (SVN repository)
+          Apache XML Commons: <a class="fork" href="http://svn.apache.org/viewvc/xerces/xml-commons/">http://svn.apache.org/viewvc/xerces/xml-commons/</a> (SVN repository)
         </li>
         <li>
           Apache Xerces Website: <a class="fork" href="http://svn.apache.org/viewvc/xerces/site/">http://svn.apache.org/viewvc/xerces/site/</a> (SVN repository)
@@ -68,7 +68,7 @@
         <p>For <strong>Apache Xerces Perl</strong>:</p>
         <source>svn co http://svn.apache.org/repos/asf/xerces/xerces-p/trunk</source>
         <p>For <strong>Apache XML Commons</strong>:</p>
-        <source>svn co http://svn.apache.org/repos/asf/xml/commons/trunk</source>
+        <source>svn co http://svn.apache.org/repos/asf/xerces/xml-commons/trunk</source>
         <p>For <strong>Apache Xerces Website</strong>:</p>
         <source>svn co http://svn.apache.org/repos/asf/xerces/site/trunk</source>
         <p>
