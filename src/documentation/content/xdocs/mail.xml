@@ -226,8 +226,8 @@
 	    <title>The XML Commons Developers List</title>
 	    <p>
 		    <em>Low Traffic</em>
-		    <a class="fork" href="mailto:commons-dev-subscribe@xml.apache.org">Subscribe</a>
-        <a class="fork" href="mailto:commons-dev-unsubscribe@xml.apache.org">Unsubscribe</a>
+		    <a class="fork" href="mailto:xml-commons-dev-subscribe@xerces.apache.org">Subscribe</a>
+        <a class="fork" href="mailto:xml-commons-dev-unsubscribe@xerces.apache.org">Unsubscribe</a>
 	    </p>
 	    <p>
 		   This is the list for those interested and involved with the active development 
@@ -235,8 +235,8 @@
 		  </p>
 		  <p><strong>Archives:</strong></p>
       <ul>
-        <li><a class="fork" href="http://mail-archives.apache.org/mod_mbox/xml-commons-dev/">http://mail-archives.apache.org/mod_mbox/xml-commons-dev/</a> (mod_mbox archives)</li>
-        <li><a class="fork" href="http://xml.apache.org/mail/commons-dev/">http://xml.apache.org/mail/commons-dev/</a> (gzipped mbox files)</li>
+        <li><a class="fork" href="http://mail-archives.apache.org/mod_mbox/xerces-xml-commons-dev/">http://mail-archives.apache.org/mod_mbox/xerces-xml-commons-dev/</a> (mod_mbox archives)</li>
+        <li><a class="fork" href="http://xerces.apache.org/mail/xml-commons-dev/">http://xerces.apache.org/mail/xml-commons-dev/</a> (gzipped mbox files)</li>
         <li><a class="fork" href="http://xml-commons-dev.markmail.org/">http://xml-commons-dev.markmail.org/</a> (MarkMail archives)</li>
       </ul>
 	  </section>
