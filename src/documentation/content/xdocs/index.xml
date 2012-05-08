@@ -18,12 +18,12 @@
 <!DOCTYPE document PUBLIC "-//APACHE//DTD Documentation V2.0//EN" "http://forrest.apache.org/dtd/document-v20.dtd">
 <document> 
   <header> 
-    <title>The Apache Xerces Project - xerces.apache.org</title> 
+    <title>The Apache Xerces&trade; Project - xerces.apache.org</title> 
   </header> 
   <body> 
     <section>
-      <title>Welcome to the Apache Xerces Project</title>
-      <p>The <em>Apache Xerces Project</em> is responsible for software
+      <title>Welcome to the Apache Xerces&trade; Project</title>
+      <p>The <em>Apache Xerces&trade; Project</em> is responsible for software
         licensed to the <a href="http://www.apache.org/">Apache Software Foundation</a>
         intended for the creation and maintenance of:</p>
         <ul>
