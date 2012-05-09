@@ -27,7 +27,7 @@
     <section id="WhoWeAre">
       <title>Who We Are</title>
       <p>
-        The <em>Apache Xerces Project</em> operates on a meritocracy: the more you do, 
+        The <em>Apache Xerces&trade; Project</em> operates on a meritocracy: the more you do, 
         the more responsibility you can obtain. This page lists all of the people who have gone the 
         extra mile and are Committers or members of the Project Management Committee. If you would 
         like to get involved, the first step is to join the <a href="site:mail">community mailing lists</a>
@@ -42,7 +42,7 @@
     </section>
 
     <section id="PMC">
-      <title>Apache Xerces Project - Project Management Committee (PMC)</title>
+      <title>Apache Xerces&trade; Project - Project Management Committee (PMC)</title>
         <ul>
           <li><a href="mailto:cargilld@ca.ibm.com">David Cargill</a></li>
           <li><a href="mailto:andy@cyberneko.net">Andy Clark</a> (ASF Member)</li>
@@ -66,7 +66,7 @@
     </section>
     
     <section id="Committers">
-      <title>Apache Xerces Project - Committers</title>
+      <title>Apache Xerces&trade; Project - Committers</title>
         <ul>
           <li><em>Neeraj Bajaj</em> (Xerces Java)</li>
           <li><em>James Berry</em> (Xerces C++)</li>
