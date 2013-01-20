@@ -1,0 +1,270 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+<META http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta content="Apache Forrest" name="Generator">
+<meta name="Forrest-version" content="0.7">
+<meta name="Forrest-skin-name" content="pelt">
+<title>Resolver tips</title>
+<link type="text/css" href="../../skin/basic.css" rel="stylesheet">
+<link media="screen" type="text/css" href="../../skin/screen.css" rel="stylesheet">
+<link media="print" type="text/css" href="../../skin/print.css" rel="stylesheet">
+<link type="text/css" href="../../skin/profile.css" rel="stylesheet">
+<script src="../../skin/getBlank.js" language="javascript" type="text/javascript"></script><script src="../../skin/getMenu.js" language="javascript" type="text/javascript"></script><script src="../../skin/fontsize.js" language="javascript" type="text/javascript"></script>
+<link rel="shortcut icon" href="../../">
+</head>
+<body onload="init()">
+<script type="text/javascript">ndeSetTextSize();</script>
+<div id="top">
+<div class="breadtrail">
+<a href="http://www.apache.org/">apache</a> &gt; <a href="http://xml.apache.org/">xml.apache</a><script src="../../skin/breadcrumbs.js" language="JavaScript" type="text/javascript"></script>
+</div>
+<div class="header">
+<div class="grouplogo">
+<a href="http://xml.apache.org/"><img class="logoImage" alt="Apache XML" src="../../images/group-logo.gif" title="Apache XML"></a>
+</div>
+<div class="projectlogo">
+<a href="http://xml.apache.org/commons/"><img class="logoImage" alt="xml-commons" src="../../images/project-logo.gif" title="Apache XML Commons"></a>
+</div>
+<div class="searchbox">
+<form action="http://www.google.com/search" method="get" class="roundtopsmall">
+<input value="xml.apache.org" name="sitesearch" type="hidden"><input onFocus="getBlank (this, 'Search the site with google');" size="25" name="q" id="query" type="text" value="Search the site with google">&nbsp; 
+                    <input attr="value" name="Search" value="Search" type="submit">
+</form>
+</div>
+<ul id="tabs">
+<li>
+<a class="base-not-selected" href="../../index.html">Home</a>
+</li>
+<li class="current">
+<a class="base-selected" href="../../components/index.html">Components</a>
+</li>
+</ul>
+</div>
+</div>
+<div id="main">
+<div id="publishedStrip">
+<div id="level2tabs"></div>
+<script type="text/javascript"><!--
+document.write("<text>Last Published:</text> " + document.lastModified);
+//  --></script>
+</div>
+<div class="breadtrail">
+             
+             &nbsp;
+           </div>
+<div id="menu">
+<div onclick="SwitchMenu('menu_selected_1.1', '../../skin/')" id="menu_selected_1.1Title" class="menutitle" style="background-image: url('../../skin/images/chapter_open.gif');">Components</div>
+<div id="menu_selected_1.1" class="selectedmenuitemgroup" style="display: block;">
+<div class="menuitem">
+<a href="../../components/index.html">Overview</a>
+</div>
+<div onclick="SwitchMenu('menu_selected_1.1.2', '../../skin/')" id="menu_selected_1.1.2Title" class="menutitle" style="background-image: url('../../skin/images/chapter_open.gif');">Resolver</div>
+<div id="menu_selected_1.1.2" class="selectedmenuitemgroup" style="display: block;">
+<div class="menuitem">
+<a href="../../components/resolver/index.html">Overview</a>
+</div>
+<div class="menuitem">
+<a href="../../components/resolver/resolver-article.html">Article</a>
+</div>
+<div class="menuitem">
+<a href="../../components/resolver/resolver-release-notes.html">Release Notes</a>
+</div>
+<div class="menuitem">
+<a href="../../components/apidocs/resolver/index.html">API docs</a>
+</div>
+<div class="menupage">
+<div class="menupagetitle">Tips</div>
+</div>
+</div>
+<div onclick="SwitchMenu('menu_1.1.3', '../../skin/')" id="menu_1.1.3Title" class="menutitle">Which</div>
+<div id="menu_1.1.3" class="menuitemgroup">
+<div class="menuitem">
+<a href="../../components/which/index.html">Overview</a>
+</div>
+<div class="menuitem">
+<a href="../../components/apidocs/which/index.html">API docs</a>
+</div>
+</div>
+<div onclick="SwitchMenu('menu_1.1.4', '../../skin/')" id="menu_1.1.4Title" class="menutitle">External</div>
+<div id="menu_1.1.4" class="menuitemgroup">
+<div class="menuitem">
+<a href="../../components/external/index.html">Overview</a>
+</div>
+</div>
+</div>
+<div id="credit"></div>
+<div id="roundbottom">
+<img style="display: none" class="corner" height="15" width="15" alt="" src="../../skin/images/rc-b-l-15-1body-2menu-3menu.png"></div>
+<div id="credit2"></div>
+</div>
+<div id="content">
+<div title="Portable Document Format" class="pdflink">
+<a class="dida" href="tips.pdf"><img alt="PDF -icon" src="../../skin/images/pdfdoc.gif" class="skin"><br>
+        PDF</a>
+</div>
+<h1>Resolver tips</h1>
+<div id="minitoc-area">
+<ul class="minitoc">
+<li>
+<a href="#intro">Introduction</a>
+</li>
+<li>
+<a href="#properties">Annotated CatalogManager.properties</a>
+</li>
+<li>
+<a href="#debug">Debug</a>
+</li>
+<li>
+<a href="#resources">Other helpful resources</a>
+</li>
+</ul>
+</div> 
+    
+<a name="N1000D"></a><a name="intro"></a>
+<h2 class="underlined_10">Introduction</h2>
+<div class="section">
+<p>This is a collection of various things to help you get started,
+        such as configuration files and default catalogs. Of course there is
+        lots of explanation in the main
+        <a href="resolver-article.html">documentation</a>.
+        These are some additional resources.
+      </p>
+</div>
+
+    
+<a name="N1001B"></a><a name="properties"></a>
+<h2 class="underlined_10">Annotated CatalogManager.properties</h2>
+<div class="section">
+<p>
+        See this example
+        <a href="CatalogManager.properties"><span class="codefrag">CatalogManager.properties</span></a>
+        file (shown below). Place it where your Java applications can find it.
+      </p>
+<pre class="code">
+######################################################################## 
+# CatalogManager provides an interface to the catalog properties.
+# Properties can come from two places: from system properties or
+# from a CatalogManager.properties file. This class provides a
+# transparent interface to both, with system properties preferred 
+# over property file values.
+
+#######################################################################
+# Catalog Files:
+# The semicolon-delimited list of catalog files.
+# Example: catalogs=./xcatalog;/share/doctypes/catalog
+
+catalogs=../conf/xml-catalog.xml
+
+#######################################################################
+# Relative Catalogs:
+# If false, relative catalog URIs are made absolute with respect to the
+# base URI of the CatalogManager.properties file. This setting only 
+# applies to catalog URIs obtained from the catalogs property in the
+# CatalogManager.properties file
+# Example: relative-catalogs = [yes|no]
+
+relative-catalogs=yes
+
+#######################################################################
+# Verbosity:
+# If non-zero, the Catalog classes will print informative and debugging
+# messages. The higher the number, the more messages.
+# Example: verbosity = [0..99]
+
+verbosity=99
+
+#######################################################################
+# Prefer:
+# Which identifier is preferred, "public" or "system"?
+# Example: xml.catalog.prefer = [public|system]
+
+prefer=system
+
+#######################################################################
+# Static-catalog:
+# Should a single catalog be constructed for all parsing, or should a
+# different catalog be created for each parser?
+# Example: static-catalog = [yes|no]
+
+static-catalog=yes
+
+#######################################################################
+# Allow-oasis-xml-catalog-pi
+# If the source document contains "oasis-xml-catalog" processing 
+# instructions, should they be used?
+# Example: allow-oasis-xml-catalog-pi = [yes|no]
+
+allow-oasis-xml-catalog-pi=yes
+
+#######################################################################
+# catalog-class-name
+# If you're using the convenience classes 
+# org.apache.xml.resolver.tools.*, this setting allows you to specify
+# an alternate class name to use for the underlying catalog.
+# Example: catalog-class-name=org.apache.xml.resolver.Resolver
+</pre>
+</div>
+
+    
+<a name="N10030"></a><a name="debug"></a>
+<h2 class="underlined_10">Debug</h2>
+<div class="section">
+<p>
+        Raise the "verbosity" parameter.
+      </p>
+<p>
+        Use 
+        "<a href="http://ngrep.sf.net/">ngrep</a>"
+        to ensure no network traffic ('ngrep dtd').
+      </p>
+</div>
+
+    
+<a name="N10041"></a><a name="resources"></a>
+<h2 class="underlined_10">Other helpful resources</h2>
+<div class="section">
+<p>Apache Cocoon uses the entity resolver. See the doc
+        <a href="http://cocoon.apache.org/2.1/userdocs/concepts/catalog.html">Entity resolution with catalogs</a>.
+      </p>
+<p>Apache Forrest uses Cocoon and the entity resolver. See the doc
+        <a href="http://forrest.apache.org/docs/validation.html">XML Validation</a> and tips for 
+        <a href="http://forrest.apache.org/docs/catalog.html">configuration</a> of xml editors.
+      </p>
+<p>
+        
+<a href="http://ant.apache.org/">Apache Ant</a>
+        uses the entity resolver. See "Core Types =&gt; XMLCatalog".
+      </p>
+<p>Apache Xerces uses the entity resolver. See the doc
+        <a href="http://xerces.apache.org/xerces2-j/faq-xcatalogs.html">Using XML Catalogs</a>.
+      </p>
+<p>
+        
+<a href="http://excalibur.apache.org/">Apache Excalibur</a>
+        has the 
+        <span class="codefrag">org.apache.excalibur.xml.DefaultEntityResolver</span>
+        which was developed in Cocoon then moved to Excalibur so that it would
+        be more widely available.
+        This hooks the resolver into the xml framework. It is available in
+        the excalibur-xmlutil package.
+      </p>
+</div>
+
+  
+</div>
+<div class="clearboth">&nbsp;</div>
+</div>
+<div id="footer">
+<div class="lastmodified">
+<script type="text/javascript"><!--
+document.write("<text>Last Published:</text> " + document.lastModified);
+//  --></script>
+</div>
+<div class="copyright">
+        Copyright &copy;
+         2001-2009 <a href="http://www.apache.org/licenses/">The Apache Software Foundation.</a>
+</div>
+</div>
+</body>
+</html>

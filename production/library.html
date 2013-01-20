@@ -1,0 +1,423 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+<META http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta content="Apache Forrest" name="Generator">
+<meta name="Forrest-version" content="0.9">
+<meta name="Forrest-skin-name" content="pelt">
+<title>The Apache Xerces&trade; Project - Reference Library</title>
+<link type="text/css" href="skin/basic.css" rel="stylesheet">
+<link media="screen" type="text/css" href="skin/screen.css" rel="stylesheet">
+<link media="print" type="text/css" href="skin/print.css" rel="stylesheet">
+<link type="text/css" href="skin/profile.css" rel="stylesheet">
+<script src="skin/getBlank.js" language="javascript" type="text/javascript"></script><script src="skin/getMenu.js" language="javascript" type="text/javascript"></script><script src="skin/fontsize.js" language="javascript" type="text/javascript"></script>
+<link rel="shortcut icon" href="favicon.ico">
+</head>
+<body onload="init()">
+<script type="text/javascript">ndeSetTextSize();</script>
+<div id="top">
+<!--+
+    |header
+    +-->
+<div class="header">
+<!--+
+    |start group logo
+    +-->
+<div class="grouplogo">
+<a href="http://xerces.apache.org/"><img class="logoImage" alt="xerces.apache.org" src="images/apache-xerces.png" title="The Apache Xerces Project is responsible for software licensed to the Apache Software Foundation intended for the creation and maintenance of XML parsers and related software components."></a>
+</div>
+<!--+
+    |end group logo
+    +-->
+<!--+
+    |start Project Logo
+    +-->
+<div class="projectlogo">
+<a href=""></a>
+</div>
+<!--+
+    |end Project Logo
+    +-->
+<!--+
+    |start Search
+    +-->
+<div class="searchbox">
+<form action="http://www.google.com/search" method="get" class="roundtopsmall">
+<input value="xerces.apache.org" name="sitesearch" type="hidden"><input onFocus="getBlank (this, 'Search the site with google');" size="25" name="q" id="query" type="text" value="Search the site with google">&nbsp; 
+                    <input name="Search" value="Search" type="submit">
+</form>
+</div>
+<!--+
+    |end search
+    +-->
+<!--+
+    |start Tabs
+    +-->
+<ul id="tabs">
+<li class="current">
+<a class="selected" href="index.html">Home</a>
+</li>
+<li>
+<a class="unselected" href="http://wiki.apache.org/xerces/">Wiki</a>
+</li>
+<li>
+<a class="unselected" href="http://xerces.markmail.org/">Mailing List Archives</a>
+</li>
+</ul>
+<!--+
+    |end Tabs
+    +-->
+</div>
+</div>
+<div id="main">
+<div id="publishedStrip">
+<!--+
+    |start Subtabs
+    +-->
+<div id="level2tabs"></div>
+<!--+
+    |end Endtabs
+    +-->
+<script type="text/javascript"><!--
+document.write("Last Published: " + document.lastModified);
+//  --></script>
+</div>
+<!--+
+    |breadtrail
+    +-->
+<div class="breadtrail">
+<a href="http://www.apache.org/">apache.org</a> &gt; <a href="http://xml.apache.org/">XML Federation</a> &gt; <a href="http://xerces.apache.org/">xerces.apache.org</a><script src="skin/breadcrumbs.js" language="JavaScript" type="text/javascript"></script>
+</div>
+<!--+
+    |start Menu, mainarea
+    +-->
+<!--+
+    |start Menu
+    +-->
+<div id="menu">
+<div onclick="SwitchMenu('menu_selected_1.1', 'skin/')" id="menu_selected_1.1Title" class="menutitle" style="background-image: url('skin/images/chapter_open.gif');">Xerces</div>
+<div id="menu_selected_1.1" class="selectedmenuitemgroup" style="display: block;">
+<div class="menuitem">
+<a href="index.html" title="Welcome to the Apache Xerces Project">Overview</a>
+</div>
+<div class="menuitem">
+<a href="charter.html" title="The Project Charter">Charter</a>
+</div>
+<div class="menuitem">
+<a href="news.html" title="News">News</a>
+</div>
+<div class="menuitem">
+<a href="http://xerces.apache.org/mirrors.cgi">Downloads</a>
+</div>
+<div class="menuitem">
+<a href="participate.html" title="Get Involved">Get Involved</a>
+</div>
+<div class="menuitem">
+<a href="team.html" title="The Apache Xerces Project Team">Who We Are</a>
+</div>
+<div class="menuitem">
+<a href="http://www.apache.org/licenses/" title="ASF License Information">License</a>
+</div>
+<div class="menuitem">
+<a href="legal.html" title="Legalities">Legal Stuff</a>
+</div>
+<div class="menuitem">
+<a href="mail.html" title="Information on Mailing Lists">Mailing Lists</a>
+</div>
+<div class="menuitem">
+<a href="repo.html" title="Information on Code Repositories">Code Repositories</a>
+</div>
+<div class="menupage">
+<div class="menupagetitle">Reference</div>
+</div>
+<div class="menuitem">
+<a href="http://www.apache.org/security/" title="Please report vulnerabilities via ASF Security">Security</a>
+</div>
+<div class="menuitem">
+<a href="http://www.apache.org/foundation/sponsorship.html" title="ASF Sponsorship Program">Sponsorship</a>
+</div>
+<div class="menuitem">
+<a href="http://www.apache.org/foundation/thanks.html" title="ASF Thanks">Thanks</a>
+</div>
+</div>
+<div onclick="SwitchMenu('menu_1.2', 'skin/')" id="menu_1.2Title" class="menutitle">Local Projects</div>
+<div id="menu_1.2" class="menuitemgroup">
+<div class="menuitem">
+<a href="http://xerces.apache.org/xerces-c/" title="Apache Xerces C++">Xerces C++</a>
+</div>
+<div class="menuitem">
+<a href="http://xerces.apache.org/xerces2-j/" title="Apache Xerces2 Java">Xerces2 Java</a>
+</div>
+<div class="menuitem">
+<a href="http://xerces.apache.org/xerces-p/" title="Apache Xerces Perl">Xerces Perl</a>
+</div>
+<div class="menuitem">
+<a href="http://xerces.apache.org/xml-commons/" title="Apache XML Commons">XML Commons</a>
+</div>
+</div>
+<div onclick="SwitchMenu('menu_1.3', 'skin/')" id="menu_1.3Title" class="menutitle">Hibernated Projects</div>
+<div id="menu_1.3" class="menuitemgroup">
+<div class="menuitem">
+<a href="http://xerces.apache.org/xerces-j/" title="Apache Xerces Java 1">Xerces Java 1</a>
+</div>
+</div>
+<div onclick="SwitchMenu('menu_1.4', 'skin/')" id="menu_1.4Title" class="menutitle">Related Projects</div>
+<div id="menu_1.4" class="menuitemgroup">
+<div class="menuitem">
+<a href="http://gump.apache.org" title="Apache Gump">Apache Gump</a>
+</div>
+<div class="menuitem">
+<a href="http://xalan.apache.org" title="Apache Xalan">Apache Xalan</a>
+</div>
+<div class="menuitem">
+<a href="http://xmlgraphics.apache.org/fop" title="Apache FOP">Apache FOP</a>
+</div>
+<div class="menuitem">
+<a href="http://xmlgraphics.apache.org/batik" title="Apache Batik">Apache Batik</a>
+</div>
+<div class="menuitem">
+<a href="http://cocoon.apache.org" title="Apache Cocoon">Apache Cocoon</a>
+</div>
+<div class="menuitem">
+<a href="http://forrest.apache.org" title="Apache Forrest">Apache Forrest</a>
+</div>
+<div class="menuitem">
+<a href="http://projects.apache.org" title="projects.apache.org">projects.apache.org</a>
+</div>
+</div>
+<div id="credit"></div>
+<div id="roundbottom">
+<img style="display: none" class="corner" height="15" width="15" alt="" src="skin/images/rc-b-l-15-1body-2menu-3menu.png"></div>
+<!--+
+  |alternative credits
+  +-->
+<div id="credit2">
+<a href="http://www.apache.org/events/current-event.html"><img border="0" title="ApacheCon" alt="ApacheCon - logo" src="http://www.apache.org/events/current-event-125x125.png" style="width: 125px;height: 125px;"></a>
+</div>
+</div>
+<!--+
+    |end Menu
+    +-->
+<!--+
+    |start content
+    +-->
+<div id="content">
+<div title="Portable Document Format" class="pdflink">
+<a class="dida" href="library.pdf"><img alt="PDF -icon" src="skin/images/pdfdoc.gif" class="skin"><br>
+        PDF</a>
+</div>
+<div class="trail">Font size: 
+	          &nbsp;<input value="Reset" class="resetfont" title="Reset text" onclick="ndeSetTextSize('reset'); return false;" type="button">      
+	          &nbsp;<input value="-a" class="smallerfont" title="Shrink text" onclick="ndeSetTextSize('decr'); return false;" type="button">
+	          &nbsp;<input value="+a" class="biggerfont" title="Enlarge text" onclick="ndeSetTextSize('incr'); return false;" type="button">
+</div>
+<h1>The Apache Xerces&trade; Project - Reference Library</h1>
+<div id="front-matter">
+<div id="minitoc-area">
+<ul class="minitoc">
+<li>
+<a href="#Reference+Library">Reference Library</a>
+</li>
+<li>
+<a href="#Technical+Resources">Technical Resources</a>
+</li>
+<li>
+<a href="#Source+Code+Philosophy+Resources">Source Code Philosophy Resources</a>
+</li>
+<li>
+<a href="#Important+XML+Standards">Important XML Standards</a>
+</li>
+</ul>
+</div>
+</div>
+    
+<a name="Reference+Library"></a>
+<h2 class="underlined_10">Reference Library</h2>
+<div class="section">
+<p>
+     The <em>Apache Xerces&trade; Project</em> lives or fails based on its human resources. Users and
+     contributors alike help the project with ideas and brainpower. A common
+     foundation of knowledge is required to effectively participate in this virtual
+     community. The following is a list of documents that we have found helpful for us
+     and may be helpful to you:
+     </p>
+</div>
+    
+<a name="Technical+Resources"></a>
+<h2 class="underlined_10">Technical Resources</h2>
+<div class="section">
+<p>
+      These resources are useful to read for anybody contributing source code to the project.
+      </p>
+<ul>
+        
+<li>
+          
+<a href="http://svnbook.red-bean.com/">Version Control with Subversion</a>
+          
+<br>
+          Written by Ben Collins-Sussman, Brian W. Fitzpatrick and C. Michael Pilato, this book 
+                    is the main manual for Subversion. 
+        </li>
+        
+<li>
+          
+<a href="http://www.apache.org/dev/version-control.html#anon-svn">Apache guidance for Subversion</a>
+          
+<br>
+          The Apache Guidelines for using Subversion. You should be familiar with them.
+        </li>
+      
+</ul>
+</div>
+    
+<a name="Source+Code+Philosophy+Resources"></a>
+<h2 class="underlined_10">Source Code Philosophy Resources</h2>
+<div class="section">
+<p> 
+        The following are a set of articles written about source code movements that help illustrate some 
+        of the attributes of a collaborative project such as this. You may not agree with all of the points 
+        of these articles, but an understanding of them will help in communicating with everyone on the project.
+    </p>
+<ul>
+        
+<li>
+          
+<a href="http://www.catb.org/~esr/writings/cathedral-bazaar/cathedral-bazaar/">The Cathedral and the Bazaar</a>
+          
+<br>
+        Written by Eric S. Raymond, this is a must read for anyone willing to join or
+                    support a volunteer project.
+      </li>
+        
+<li>
+          
+<a href="http://catb.org/~esr/writings/homesteading/homesteading/">Homesteading the Noosphere</a>
+          
+<br>
+        Written by Eric S. Raymond, this is a sequel to "The Cathedral and the Bazaar". It
+                    details the property and ownership customs of the open-source culture. This
+                    analysis has larg implications for anyone interested in organizing large-scale
+                    intellectual collaborations such as this project. 
+      </li>
+      
+</ul>
+</div>
+    
+<a name="Important+XML+Standards"></a>
+<h2 class="underlined_10">Important XML Standards</h2>
+<div class="section">
+<p>
+        The following are a set of standards and specifications that the various sub-projects of 
+        Xerces implement. Having an understanding of some or all of these is important for anyone
+        contributing to the project.
+      </p>
+<ul>
+	      
+<li>
+<strong>W3C XML Core</strong>:
+	      <ul>
+		      
+<li>
+<a href="http://www.w3.org/TR/REC-xml/">XML 1.0</a>
+</li>
+		      
+<li>
+<a href="http://www.w3.org/TR/xml11/">XML 1.1</a>
+</li>
+		      
+<li>
+<a href="http://www.w3.org/TR/REC-xml-names/">Namespaces in XML 1.0</a>
+</li>
+		      
+<li>
+<a href="http://www.w3.org/TR/xml-names11/">Namespaces in XML 1.1</a>
+</li>
+		      
+<li>
+<a href="http://www.w3.org/TR/xml-infoset/">XML Information Set</a>
+</li>
+		      
+<li>
+<a href="http://www.w3.org/TR/xinclude/">XInclude 1.0</a>
+</li>
+	      
+</ul>
+	      
+</li>
+	      
+<li>
+<strong>W3C XML Schema</strong>:
+	      <ul>
+		      
+<li>
+<a href="http://www.w3.org/TR/xmlschema-0/">XML Schema 1.0 Part 0: Primer</a>
+</li>
+		      
+<li>
+<a href="http://www.w3.org/TR/xmlschema-1/">XML Schema 1.0 Part 1: Structures</a>
+</li>
+		      
+<li>
+<a href="http://www.w3.org/TR/xmlschema-2/">XML Schema 1.0 Part 2: Datatypes</a>
+</li>
+              
+<li>
+<a href="http://www.w3.org/TR/xmlschema11-1/">XML Schema 1.1 Part 1: Structures</a>
+</li>
+              
+<li>
+<a href="http://www.w3.org/TR/xmlschema11-2/">XML Schema 1.1 Part 2: Datatypes</a>
+</li>
+	      
+</ul>
+	      
+</li>
+	      
+<li>
+<strong>W3C DOM</strong>: <a href="http://www.w3.org/DOM/DOMTR">DOM L1, L2 and L3 specifications</a>
+</li>
+	      
+<li>
+<strong>SAX</strong>: <a href="http://www.saxproject.org/">Simple API for XML (SAX)</a>
+</li>
+	      
+<li>
+<strong>JAXP (JSR 206)</strong>: <a href="http://www.jcp.org/en/jsr/detail?id=206">Java API for XML Processing (JAXP)</a>
+</li>
+	      
+<li>
+<strong>StAX (JSR 173)</strong>: <a href="http://www.jcp.org/en/jsr/detail?id=173">Streaming API for XML (StAX)</a>
+</li>
+      
+</ul>
+</div>
+  
+</div>
+<!--+
+    |end content
+    +-->
+<div class="clearboth">&nbsp;</div>
+</div>
+<div id="footer">
+<!--+
+    |start bottomstrip
+    +-->
+<div class="lastmodified">
+<script type="text/javascript"><!--
+document.write("Last Published: " + document.lastModified);
+//  --></script>
+</div>
+<div class="copyright">
+        Copyright &copy;
+         1999-2012 <a href="http://www.apache.org/licenses/">The Apache Software Foundation.</a>
+<br>
+    Apache Xerces, Xerces, Apache, the Apache feather logo, and the Apache Xerces
+    logo are trademarks of The Apache Software Foundation.
+  </div>
+<!--+
+    |end bottomstrip
+    +-->
+</div>
+</body>
+</html>

@@ -1,0 +1,272 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+<META http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta content="Apache Forrest" name="Generator">
+<meta name="Forrest-version" content="0.7">
+<meta name="Forrest-skin-name" content="pelt">
+<title>How to produce xml-commons website with Apache Forrest</title>
+<link type="text/css" href="skin/basic.css" rel="stylesheet">
+<link media="screen" type="text/css" href="skin/screen.css" rel="stylesheet">
+<link media="print" type="text/css" href="skin/print.css" rel="stylesheet">
+<link type="text/css" href="skin/profile.css" rel="stylesheet">
+<script src="skin/getBlank.js" language="javascript" type="text/javascript"></script><script src="skin/getMenu.js" language="javascript" type="text/javascript"></script><script src="skin/fontsize.js" language="javascript" type="text/javascript"></script>
+<link rel="shortcut icon" href="">
+</head>
+<body onload="init()">
+<script type="text/javascript">ndeSetTextSize();</script>
+<div id="top">
+<div class="breadtrail">
+<a href="http://www.apache.org/">apache</a> &gt; <a href="http://xml.apache.org/">xml.apache</a><script src="skin/breadcrumbs.js" language="JavaScript" type="text/javascript"></script>
+</div>
+<div class="header">
+<div class="grouplogo">
+<a href="http://xml.apache.org/"><img class="logoImage" alt="Apache XML" src="images/group-logo.gif" title="Apache XML"></a>
+</div>
+<div class="projectlogo">
+<a href="http://xml.apache.org/commons/"><img class="logoImage" alt="xml-commons" src="images/project-logo.gif" title="Apache XML Commons"></a>
+</div>
+<div class="searchbox">
+<form action="http://www.google.com/search" method="get" class="roundtopsmall">
+<input value="xml.apache.org" name="sitesearch" type="hidden"><input onFocus="getBlank (this, 'Search the site with google');" size="25" name="q" id="query" type="text" value="Search the site with google">&nbsp; 
+                    <input attr="value" name="Search" value="Search" type="submit">
+</form>
+</div>
+<ul id="tabs">
+<li class="current">
+<a class="base-selected" href="index.html">Home</a>
+</li>
+<li>
+<a class="base-not-selected" href="components/index.html">Components</a>
+</li>
+</ul>
+</div>
+</div>
+<div id="main">
+<div id="publishedStrip">
+<div id="level2tabs"></div>
+<script type="text/javascript"><!--
+document.write("<text>Last Published:</text> " + document.lastModified);
+//  --></script>
+</div>
+<div class="breadtrail">
+             
+             &nbsp;
+           </div>
+<div id="menu">
+<div onclick="SwitchMenu('menu_1.1', 'skin/')" id="menu_1.1Title" class="menutitle">About</div>
+<div id="menu_1.1" class="menuitemgroup">
+<div class="menuitem">
+<a href="index.html">Index</a>
+</div>
+<div class="menuitem">
+<a href="licenses.html">Licenses</a>
+</div>
+<div class="menuitem">
+<a href="http://xerces.apache.org/mirrors.cgi">Download</a>
+</div>
+<div class="menuitem">
+<a href="faq.html">FAQs</a>
+</div>
+<div class="menuitem">
+<a href="changes.html">Changes</a>
+</div>
+<div class="menuitem">
+<a href="todo.html">Todo</a>
+</div>
+<div class="menuitem">
+<a href="history.html">History</a>
+</div>
+<div class="menuitem">
+<a href="http://www.apache.org/foundation/sponsorship.html">ASF Sponsorship Program</a>
+</div>
+<div class="menuitem">
+<a href="http://www.apache.org/foundation/thanks.html">ASF Thanks</a>
+</div>
+</div>
+<div onclick="SwitchMenu('menu_1.2', 'skin/')" id="menu_1.2Title" class="menutitle">Components</div>
+<div id="menu_1.2" class="menuitemgroup">
+<div class="menuitem">
+<a href="components/index.html">Overview</a>
+</div>
+<div onclick="SwitchMenu('menu_1.2.2', 'skin/')" id="menu_1.2.2Title" class="menutitle">Resolver</div>
+<div id="menu_1.2.2" class="menuitemgroup">
+<div class="menuitem">
+<a href="components/resolver/index.html">Overview</a>
+</div>
+<div class="menuitem">
+<a href="components/resolver/resolver-article.html">Article</a>
+</div>
+<div class="menuitem">
+<a href="components/resolver/resolver-release-notes.html">Release Notes</a>
+</div>
+<div class="menuitem">
+<a href="components/apidocs/resolver/index.html">API docs</a>
+</div>
+<div class="menuitem">
+<a href="components/resolver/tips.html">Tips</a>
+</div>
+</div>
+<div onclick="SwitchMenu('menu_1.2.3', 'skin/')" id="menu_1.2.3Title" class="menutitle">Which</div>
+<div id="menu_1.2.3" class="menuitemgroup">
+<div class="menuitem">
+<a href="components/which/index.html">Overview</a>
+</div>
+<div class="menuitem">
+<a href="components/apidocs/which/index.html">API docs</a>
+</div>
+</div>
+<div onclick="SwitchMenu('menu_1.2.4', 'skin/')" id="menu_1.2.4Title" class="menutitle">External</div>
+<div id="menu_1.2.4" class="menuitemgroup">
+<div class="menuitem">
+<a href="components/external/index.html">Overview</a>
+</div>
+</div>
+</div>
+<div onclick="SwitchMenu('menu_selected_1.3', 'skin/')" id="menu_selected_1.3Title" class="menutitle" style="background-image: url('skin/images/chapter_open.gif');">Getting Involved</div>
+<div id="menu_selected_1.3" class="selectedmenuitemgroup" style="display: block;">
+<div class="menuitem">
+<a href="index.html#cvs">SVN</a>
+</div>
+<div class="menuitem">
+<a href="index.html#mailing">Mail lists</a>
+</div>
+<div class="menuitem">
+<a href="http://marc.theaimsgroup.com/?l=xml-commons-dev">Mail Archives</a>
+</div>
+<div class="menuitem">
+<a href="http://issues.apache.org/bugzilla/">Bugs and Issues</a>
+</div>
+<div class="menupage">
+<div class="menupagetitle">How-to Forrest</div>
+</div>
+</div>
+<div id="credit"></div>
+<div id="roundbottom">
+<img style="display: none" class="corner" height="15" width="15" alt="" src="skin/images/rc-b-l-15-1body-2menu-3menu.png"></div>
+<div id="credit2"></div>
+</div>
+<div id="content">
+<div title="Portable Document Format" class="pdflink">
+<a class="dida" href="howto-forrest.pdf"><img alt="PDF -icon" src="skin/images/pdfdoc.gif" class="skin"><br>
+        PDF</a>
+</div>
+<h1>How to produce xml-commons website with Apache Forrest</h1>
+<div id="minitoc-area">
+<ul class="minitoc">
+<li>
+<a href="#overview">Overview</a>
+</li>
+<li>
+<a href="#install">Install Forrest version 0.7 on localhost</a>
+</li>
+<li>
+<a href="#content">Edit the content</a>
+</li>
+<li>
+<a href="#build">Build it and view it</a>
+</li>
+<li>
+<a href="#xml-site">Updating the website</a>
+</li>
+<li>
+<a href="#other">Other notes</a>
+</li>
+</ul>
+</div> 
+    
+<a name="N1000D"></a><a name="overview"></a>
+<h2 class="underlined_10">Overview</h2>
+<div class="section">
+<p>
+        This is the procedure for building the xml-commons website
+        with Apache Forrest.
+      </p>
+</div>
+
+    
+<a name="N10017"></a><a name="install"></a>
+<h2 class="underlined_10">Install Forrest version 0.7 on localhost</h2>
+<div class="section">
+<p>
+        Follow the document:
+        <a href="http://xml.apache.org/forrest/your-project.html">Using
+        Forrest</a>
+      
+</p>
+</div>
+
+    
+<a name="N10025"></a><a name="content"></a>
+<h2 class="underlined_10">Edit the content</h2>
+<div class="section">
+<pre class="code">
+vi src/documentation/content/xdocs/*.xml
+</pre>
+</div>
+
+    
+<a name="N10030"></a><a name="build"></a>
+<h2 class="underlined_10">Build it and view it</h2>
+<div class="section">
+<pre class="code">
+cd xml-commons
+forrest
+</pre>
+<p>which validates and builds the docs.
+        If you want to only validate the xdocs then do
+        <span class="codefrag">'forrest validate-xdocs'</span>. You can get even faster
+        turnaround for developing the docs by using <span class="codefrag">'forrest run'</span>
+        to run a live forrest webapp. When finished, do 
+        <span class="codefrag">'forrest'</span> to build the full site.
+      </p>
+</div>
+
+    
+<a name="N10047"></a><a name="xml-site"></a>
+<h2 class="underlined_10">Updating the website</h2>
+<div class="section">
+<p>Copy everything in <span class="codefrag">./build/site</span> over to the xml-site
+        repository at <span class="codefrag">xml-site/targets/commons</span> and commit.
+      </p>
+<p>There is a cronjob on www.apache.org that does a regular cvs checkout
+        to refresh the website.
+      </p>
+</div>
+
+    
+<a name="N1005A"></a><a name="other"></a>
+<h2 class="underlined_10">Other notes</h2>
+<div class="section">
+<p>
+There are some other general notes at <span class="codefrag">xml-commons/readme-build.txt</span>
+
+</p>
+<p>
+A project sitemap has been added at
+<span class="codefrag">src/documentation/sitemap.xmap</span>
+There is a hard-coded path in our sitemap to the DocBook XSL stylesheets.
+If that is different on your system, then tweak the sitemap.xmap to suit.
+</p>
+<p>Try to keep our skinconf.xml and forrest.properties
+in sync with the Forrest "fresh-site" stuff.
+</p>
+</div>
+
+  
+</div>
+<div class="clearboth">&nbsp;</div>
+</div>
+<div id="footer">
+<div class="lastmodified">
+<script type="text/javascript"><!--
+document.write("<text>Last Published:</text> " + document.lastModified);
+//  --></script>
+</div>
+<div class="copyright">
+        Copyright &copy;
+         2001-2009 <a href="http://www.apache.org/licenses/">The Apache Software Foundation.</a>
+</div>
+</div>
+</body>
+</html>

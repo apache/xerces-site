@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="ISO-8859-1"?><!DOCTYPE rss PUBLIC "-//Netscape Communications//DTD RSS 0.91//EN" "http://my.netscape.com/publish/formats/rss-0.91.dtd">
+<rss version="0.91"><channel><title>xml-commons Changes</title><link>http://xml.apache.org/commons/changes.html</link><description>xml-commons Changes</description><language>en-us</language><item><title>code add</title><link>http://xml.apache.org/commons/changes.html</link><description>code add
+              by
+              mrglavas
+              :
+              
+       Added classes and method signatures introduced by JAXP 1.4.
+      </description></item><item><title>code add</title><link>http://xml.apache.org/commons/changes.html</link><description>code add
+              by
+              mrglavas
+              :
+              
+       Added the StAX 1.0 API (JSR 173). Sources based off of the distribution from Apache Geronimo.
+      </description></item><item><title>code add</title><link>http://xml.apache.org/commons/changes.html</link><description>code add
+              by
+              mrglavas
+              :
+              
+       Added the Java Language Binding for the Element Traversal API (org.w3c.dom.ElementTraversal).
+      </description></item><item><title>code add</title><link>http://xml.apache.org/commons/changes.html</link><description>code add
+              by
+              mrglavas
+              :
+              
+       Added default implementations to SchemaFactory for the XML Schema 1.0 and 1.1 
+       language identifiers. See the
+       XML Schema 1.1
+       specification for more information.
+      </description></item><item><title>code fix
+                (bug 41931)
+              </title><link>http://xml.apache.org/commons/changes.html</link><description>code fix
+              by
+              mrglavas
+                (fixes bug 41931)
+              
+              :
+              
+       Fixed bugs in SchemaFactory and XPathFactory which caused them to always use the
+       system ClassLoader when searching for META-INF/services files instead of the
+       ClassLoader that would be used to load the concrete factory class.
+       Thanks to Brett Finnell.</description></item><item><title>code update</title><link>http://xml.apache.org/commons/changes.html</link><description>code update
+              by
+              mrglavas
+              :
+              
+       Updated each of the JAXP factory classes so that they treat an empty string value
+       for their system property as if it had not been set. Previously the factories would 
+       make a futile attempt to create an instance of a class named "" and then fail.
+      </description></item><item><title>code fix</title><link>http://xml.apache.org/commons/changes.html</link><description>code fix
+              by
+              mrglavas
+              :
+              
+       Fixed the FactoryFinders so that they no longer catch and ignore ThreadDeath
+       and serious VM errors such as an OutOfMemoryError or a StackOverflowError.
+      </description></item><item><title>code fix</title><link>http://xml.apache.org/commons/changes.html</link><description>code fix
+              by
+              mrglavas
+              :
+              
+       Fixed the default implementation of DatatypeFactory.createDurationDayTime(long)
+       so that it behaves according to the JAXP specification. Previously it was just 
+       delegating to DatatypeFactory.newDuration(long) which has different behaviour
+       than the createDurationDayTime method.
+      </description></item><item><title>code fix</title><link>http://xml.apache.org/commons/changes.html</link><description>code fix
+              by
+              mrglavas
+              :
+              
+       Corrected the default implementations of DatatypeFactory.newDurationYearMonth() 
+       and DatatypeFactory.newDurationDayTime() so that they behave according to the 
+       JAXP specification. These methods must reject lexical values which are not valid 
+       instances of xs:yearMonthDuration and xs:dayTimeDuration. They were not doing so
+       before.
+      </description></item><item><title>code fix</title><link>http://xml.apache.org/commons/changes.html</link><description>code fix
+              by
+              mrglavas
+              :
+              
+       Fixed bugs which could cause NullPointerExceptions to be thrown from the default
+       implementations of Duration.getYears(), Duration.getMonths(), etc...
+      </description></item><item><title>code fix</title><link>http://xml.apache.org/commons/changes.html</link><description>code fix
+              by
+              mrglavas
+              :
+              
+       Fixed bugs in the DatatypeFactory.newDurationDayTime() and 
+       DatatypeFactory.newDurationYearMonth() methods where BigIntegers
+       were being created for DatatypeConstants.FIELD_UNDEFINED values
+       instead of assigning the value to null in the Duration.
+      </description></item><item><title>code update</title><link>http://xml.apache.org/commons/changes.html</link><description>code update
+              by
+              mrglavas
+              :
+              
+       Implemented minor performance improvements in XMLGregorianCalendar.equals()
+       and Duration.equals(). If the given object is "this" object return true 
+       immediately.
+      </description></item><item><title>code update</title><link>http://xml.apache.org/commons/changes.html</link><description>code update
+              by
+              mrglavas
+              :
+              
+       Eliminated an unnecessary conversion to String in Duration.multiply(int).
+      </description></item><item><title>code update</title><link>http://xml.apache.org/commons/changes.html</link><description>code update
+              by
+              mrglavas
+              :
+              
+       Updated the File to URI conversion code in StreamResult so that it is consistent 
+       with StreamSource.
+      </description></item><item><title>docs fix</title><link>http://xml.apache.org/commons/changes.html</link><description>docs fix
+              by
+              mrglavas
+              :
+              
+       Fixed miscellaneous typographical errors in the Javadocs.
+      </description></item></channel></rss>
