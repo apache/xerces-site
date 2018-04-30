@@ -99,8 +99,9 @@
   <P>
    A sample demonstrating how to use the JAXP 1.4 Validation API
    to create a validator and use the validator to validate input
-   from SAX, DOM or a stream. The output of this program shows the 
-   time spent executing the Validator.validate(Source) method.
+   from SAX, DOM, StAX or a stream. The output of this program
+   shows the time spent executing the Validator.validate(Source)
+   method.
   </P>
   <P>
    This class is useful as a &quot;poor-man's&quot; performance tester to
@@ -109,8 +110,8 @@
    validation time of a validator will include both VM class load time 
    and validator initialization that would not be present in subsequent
    validations with the same document. Also note that when the source for
-   validation is SAX or a stream, the validation time will also include
-   the time to parse the document, whereas the DOM validation is
+   validation is SAX, StAX or a stream, the validation time will also 
+   include the time to parse the document, whereas the DOM validation is
    completely in memory. 
   </P>
   <TABLE border="0" cellpadding="0" cellspacing="3" width="100%"><TR><TD valign="top" width="20"><IMG alt="Note:" border="0" height="24" hspace="0" src="resources/note.gif" vspace="0" width="20"></TD><TD valign="top"><FONT color="#000000" face="arial,helvetica,sanserif" size="-1"><I>
@@ -382,6 +383,6 @@
   </FONT></TD></TR></TABLE><BR>
  </FONT></TD></TR></TABLE><BR>
 </TD></TR></TABLE></TD></TR></TABLE><BR><TABLE border="0" cellpadding="0" cellspacing="0" width="620"><TR><TD bgcolor="#0086b2"><IMG height="1" src="images/dot.gif" width="1"></TD></TR><TR><TD align="center"><FONT color="#0086b2" size="-1"><I>
-              Copyright &copy; 1999-2010 The Apache Software Foundation.
+              Copyright &copy; 1999-2018 The Apache Software Foundation.
               All Rights Reserved.
             </I></FONT></TD></TR></TABLE></BODY></HTML>
