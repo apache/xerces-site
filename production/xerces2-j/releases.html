@@ -75,6 +75,12 @@
      	<CODE>
      [Mukul Gandhi]
     </CODE></LI><LI><IMG alt="fix:" border="0" hspace="4" src="resources/changes-fix.jpg" vspace="4">
+      		Fixed possible security issue: an implementation of the NamedNodeMapImpl class in the JAXP component did not 
+      		limit the amount of memory allocated when creating object instance from a serialized form. A specially-crafted 
+      		input could cause a java application to use an excessive amount of memory when deserialized.
+     	<CODE>
+     [David Dillard, Michael Glavassevich, Mukul Gandhi]
+    </CODE></LI><LI><IMG alt="fix:" border="0" hspace="4" src="resources/changes-fix.jpg" vspace="4">
       		Implemented minor and major fixes in certain areas, to XML Schema 1.0 and 1.1 implementations.
      	<CODE>
      [Michael Glavassevich, Khaled Noaman, Sandy Gao, Mukul Gandhi]
