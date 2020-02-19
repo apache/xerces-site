@@ -67,17 +67,17 @@
      	<CODE>
      [Mukul Gandhi, Yitzhak Khabinsky]
     </CODE></LI><LI><IMG alt="fix:" border="0" hspace="4" src="resources/changes-fix.jpg" vspace="4">
-      	  For certain cases, while doing XML Schema 1.1 xs:assert validations, error messages appeared
-      	  like following 'FOAR0001 - Division by zero'. Modified such error messages, to now contain
-      	  the character ':' instead of '-' (since, the character '-' can be confused with a negation symbol).	
+      	  When XML Schema 1.1 documents having xs:assert are used for XML document validation, for certain use cases 
+      	  error messages appeared like following 'FOAR0001 - Division by zero'. Modified such error messages, to now 
+      	  contain the character ':' instead of '-' (since, the character '-' may be confused with a negation symbol).	
        <CODE>
      [Mukul Gandhi]
     </CODE></LI><LI><IMG alt="fix:" border="0" hspace="4" src="resources/changes-fix.jpg" vspace="4">
-      	   The 'XML Schema 1.1 structures' REC in the section, &quot;3.2.3 Constraints on XML Representations of 
-      	   Attribute Declarations (Schema Representation Constraint: Attribute Declaration 
-      	   Representation)&quot; mentions, '5 If fixed and use are both present, use must not have the actual value 
-      	   prohibited'. This functionality is newly introduced in XML Schema 1.1. Fixed a runtime validation issue 
-      	   for this XSD clause, when XSD 1.1 implementation is invoked in XSD 1.0 mode.
+      	   The 'XML Schema 1.1 structures' Recommendation in the section, &quot;3.2.3 Constraints on XML Representations 
+      	   of Attribute Declarations (Schema Representation Constraint: Attribute Declaration Representation)&quot; 
+      	   mentions, '5 If fixed and use are both present, use must not have the actual value prohibited'. This 
+      	   functionality is newly introduced in XML Schema 1.1. Fixed a runtime validation issue for this XSD clause, 
+      	   when XSD 1.1 implementation is invoked in XSD 1.0 mode.
      	<CODE>
      [Mukul Gandhi]
     </CODE></LI><LI><IMG alt="fix:" border="0" hspace="4" src="resources/changes-fix.jpg" vspace="4">
@@ -94,7 +94,7 @@
     </CODE></LI><LI><IMG alt="fix:" border="0" hspace="4" src="resources/changes-fix.jpg" vspace="4">
       	   Fixed minor bugs and made various improvements.
      	<CODE>
-     [Michael Glavassevich, Mukul Gandhi, Octavian Nadolu]
+     [Mukul Gandhi, Michael Glavassevich, Octavian Nadolu]
     </CODE></LI><LI><IMG alt="add:" border="0" hspace="4" src="resources/changes-add.jpg" vspace="4">
            Added many new tests to the regression since the previous Xerces release, for Xerces's
            XML Schema 1.0 and 1.1 implementations.
