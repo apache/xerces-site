@@ -59,7 +59,7 @@
         <CODE>org.apache.xerces.xni.grammars.Grammar</CODE>
         interface; simply differentiates objects that are Xerces
         grammars from other objects, as well as providing a means
-        to get at the location information (<CODE>XMLGrammarDescription</CODE>) for the grammar represented..</LI>
+        to get at the location information (<CODE>XMLGrammarDescription</CODE>) for the grammar represented.</LI>
         <LI><CODE>XMLGrammarDescription</CODE>:  defined by the
         <CODE>org.apache.xerces.xni.grammars.XMLGrammarDescription</CODE>
         interface, holds some basic location information common to all grammars.
@@ -204,11 +204,11 @@
         are instances of
         <CODE>org.apache.xerces.impl.dtd.XMLDTDDescription</CODE>.</LI>
         <LI>If their publicId or expandedSystemId fields are
-        non-null they must be identical;</LI>
+        non-null they must be identical.</LI>
         <LI>If one of the descriptions has a root element
         defined, it must be the same as the root element defined
         in the other description, or be in the list of global
-        elements stored in that description;</LI>
+        elements stored in that description.</LI>
         <LI>If neither has a root element defined, then they must
         share at least one global element declaration in
         common.</LI>
@@ -377,15 +377,15 @@ DocumentBuilder builder = // JAXP factory invocation
         <A href="api.html#xml-schema-api-documentation">API</A> docs for
         the <CODE>org.apache.xerces.xs</CODE>
         package.  Assuming you have produced a Grammar object from an XML Schema
-        document by some means, to turn that object
+        document by some means. To turn that object
         into an object usable in this API, do the following:
     </P>
     <OL>
         <LI>
-            Cast the Grammar object to <CODE>org.apache.xerces.xni.grammars.XSGrammar</CODE>;
+            Cast the Grammar object to <CODE>org.apache.xerces.xni.grammars.XSGrammar</CODE>.
         </LI>
         <LI>
-            Call the <CODE>toXSModel()</CODE> method on the casted object;
+            Call the <CODE>toXSModel()</CODE> method on the casted object.
         </LI>
         <LI>
             Use the methods in the <CODE>org.apache.xerces.xs.XSModel</CODE>
