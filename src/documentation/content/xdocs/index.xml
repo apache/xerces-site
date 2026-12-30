@@ -24,7 +24,7 @@
     <section>
       <title>Welcome to the Apache Xerces&trade; Project</title>
       <p>The <em>Apache Xerces&trade; Project</em> is responsible for software
-        licensed to the <a href="http://www.apache.org/">Apache Software Foundation</a>
+        licensed to the <a href="https://www.apache.org/">Apache Software Foundation</a>
         intended for the creation and maintenance of:</p>
         <ul>
           <li>XML parsers</li>
@@ -33,9 +33,9 @@
     </section>
     <section>
       <title>Over a Decade at the Apache Software Foundation</title>
-      <p><a href="http://www.apache.org/foundation/press/letter_2009_03_25.html"><img src="http://www.apache.org/images/10yearsASF_170x101.jpg"/></a></p>
+      <p><a href="https://www.apache.org/foundation/press/letter_2009_03_25.html"><img src="https://www.apache.org/images/10yearsASF_170x101.jpg"/></a></p>
       <p>In November 2009, Xerces celebrated ten years of life at the ASF (which also celebrated its tenth anniversary). We've come a long way from the 
-         initial code donations in 1999, starting as a member of the <a href="http://xml.apache.org">XML project</a>, eventually becoming a top-level project 
+         initial code donations in 1999, starting as a member of the <a href="https://xml.apache.org">XML project</a>, eventually becoming a top-level project 
          in 2005, over the years creating new generations of Xerces Java and C++ within the community, with many releases and hopefully many more in the
          years to come.</p>
     </section>
@@ -51,7 +51,6 @@
       </ul>
       <section id="xerces-c">
         <title>Apache Xerces C++</title>
-        <p><script type="text/javascript" src="http://www.ohloh.net/p/3465/widgets/project_users_logo.js"/></p>
         <p>Xerces-C++ is a validating XML parser written in a portable subset of C++. Xerces-C++ makes it easy to give your application the ability to read 
         and write XML data. A shared library is provided for parsing, generating, manipulating, and validating XML documents. Xerces-C++ is faithful to the XML 
         1.0 and 1.1 recommendations and many associated standards.</p>
@@ -61,7 +60,6 @@
       </section>
       <section id="xerces2-j">
         <title>Apache Xerces2 Java</title>
-        <p><script type="text/javascript" src="http://www.ohloh.net/p/3466/widgets/project_users_logo.js"/></p>
         <p>Xerces2 Java is a library for parsing, validating and manipulating XML documents.</p>
         <p>Xerces 2.x introduced the Xerces Native Interface (XNI), a complete framework for building parser components and configurations that is extremely 
         modular and easy to program. XNI is merely an internal set of interfaces. There is no need for an XML application programmer to learn XNI if they only 
@@ -89,7 +87,6 @@
       </section>
       <section id="xerces-p">
         <title>Apache Xerces Perl</title>
-        <p><script type="text/javascript" src="http://www.ohloh.net/p/12649/widgets/project_users_logo.js"/></p>
         <p>XML::Xerces is the Perl API to the Apache project's Xerces XML parser. It is implemented using the Xerces C++ API, and it provides access to most of the 
         C++ API from Perl. Because it is based on Xerces-C, XML::Xerces provides a validating XML parser that makes it easy to give your application the ability to 
         read and write XML data. Classes are provided for parsing, generating, manipulating, and validating XML documents. XML::Xerces is faithful to the XML 1.0 
@@ -103,7 +100,6 @@
       </section>
       <section id="xml-commons">
         <title>Apache XML Commons</title>
-        <p><script type="text/javascript" src="http://www.ohloh.net/p/5471/widgets/project_users_logo.js"/></p>
         <p>Apache XML Commons provides an Apache-hosted set of SAX, DOM and JAXP interfaces for use in other xml-based projects. It is also home to the XML Commons 
         Resolver, a component which can be used in a wide variety of XML parsing, processing and related programs to resolve various public or system identifiers into 
         accessible URLs for use by your application. The resolver supports several catalog types for mapping, including OASIS XML, OASIS TR 9401 and XCatalog styles.</p>
