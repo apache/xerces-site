@@ -25,9 +25,9 @@ This file contains an outline of the site's information content.  It is used to:
 <link href="site:changes"> links to changes.html (or ../changes.html if in
   subdir).
 - Provide aliases for external URLs in the external-refs section.  Eg, <link
-  href="ext:cocoon"> links to http://cocoon.apache.org/ 
+  href="ext:cocoon"> links to https://cocoon.apache.org/
 
-See http://forrest.apache.org/docs/linking.html for more info
+See https://forrest.apache.org/docs/linking.html for more info
 -->
 
 <site label="Xerces" href="" xmlns="http://apache.org/forrest/linkmap/1.0" tab="">
@@ -36,18 +36,18 @@ See http://forrest.apache.org/docs/linking.html for more info
     <index label="Overview" href="index.html" description="Welcome to the Apache Xerces Project"/>
     <charter label="Charter" href="charter.html" description="The Project Charter"/>
     <news label="News" href="news.html" description="News"/>
-    <download label="Downloads" href="http://xerces.apache.org/mirrors.cgi"/>
+    <download label="Downloads" href="https://xerces.apache.org/mirrors.cgi"/>
     <download_html href="mirrors.html"/><!-- so the page is part of a tab -->
     <participate label="Get Involved" href="participate.html" description="Get Involved"/>
     <team label="Who We Are" href="team.html" description="The Apache Xerces Project Team"/>
-    <asf-license label="License" href="http://www.apache.org/licenses/" description="ASF License Information"/>
+    <asf-license label="License" href="https://www.apache.org/licenses/" description="ASF License Information"/>
     <legal label="Legal Stuff" href="legal.html" description="Legalities"/>
     <mail label="Mailing Lists" href="mail.html" description="Information on Mailing Lists"/>
     <repo label="Code Repositories" href="repo.html" description="Information on Code Repositories"/>
     <ref label="Reference" href="library.html" description="Reference Library"/>
-    <asf-security label="Security" href="http://www.apache.org/security/" description="Please report vulnerabilities via ASF Security"/>
-    <asf-sponsorship label="Sponsorship" href="http://www.apache.org/foundation/sponsorship.html" description="ASF Sponsorship Program"/>
-    <asf-thanks label="Thanks" href="http://www.apache.org/foundation/thanks.html" description="ASF Thanks"/>
+    <asf-security label="Security" href="https://www.apache.org/security/" description="Please report vulnerabilities via ASF Security"/>
+    <asf-sponsorship label="Sponsorship" href="https://www.apache.org/foundation/sponsorship.html" description="ASF Sponsorship Program"/>
+    <asf-thanks label="Thanks" href="https://www.apache.org/foundation/thanks.html" description="ASF Thanks"/>
   </about>
   
   <local-projects label="Local Projects">
@@ -62,28 +62,28 @@ See http://forrest.apache.org/docs/linking.html for more info
   </hibernated-projects>
   
   <related-projects label="Related Projects">
-    <gump label="Apache Gump" href="http://gump.apache.org" description="Apache Gump"/>
-    <xalan label="Apache Xalan" href="http://xalan.apache.org" description="Apache Xalan"/>
-    <fop label="Apache FOP" href="http://xmlgraphics.apache.org/fop" description="Apache FOP"/>
-    <batik label="Apache Batik" href="http://xmlgraphics.apache.org/batik" description="Apache Batik"/>
-    <forrest label="Apache Cocoon" href="http://cocoon.apache.org" description="Apache Cocoon"/>
-    <forrest label="Apache Forrest" href="http://forrest.apache.org" description="Apache Forrest"/>
-    <projects.apache.org label="projects.apache.org" href="http://projects.apache.org" description="projects.apache.org"/>
+    <gump label="Apache Gump" href="https://gump.apache.org" description="Apache Gump"/>
+    <xalan label="Apache Xalan" href="https://xalan.apache.org" description="Apache Xalan"/>
+    <fop label="Apache FOP" href="https://xmlgraphics.apache.org/fop" description="Apache FOP"/>
+    <batik label="Apache Batik" href="https://xmlgraphics.apache.org/batik" description="Apache Batik"/>
+    <forrest label="Apache Cocoon" href="https://cocoon.apache.org" description="Apache Cocoon"/>
+    <forrest label="Apache Forrest" href="https://forrest.apache.org" description="Apache Forrest"/>
+    <projects.apache.org label="projects.apache.org" href="https://projects.apache.org" description="projects.apache.org"/>
   </related-projects>
 
   <external-refs>
-    <xerces.apache.org href="http://xerces.apache.org/">
+    <xerces.apache.org href="https://xerces.apache.org/">
       <xerces-c href="xerces-c/"/>
       <xerces-j href="xerces-j/"/>
       <xerces2-j href="xerces2-j/"/>
       <xerces-p href="xerces-p/"/>
       <xml-commons href="xml-commons/"/>
     </xerces.apache.org>
-    <www.apache.org href="http://www.apache.org/"/>
+    <www.apache.org href="https://www.apache.org/"/>
     <issues.apache.org href="https://issues.apache.org/">
       <jira href="jira/"/>
     </issues.apache.org>
-    <archive.apache.org href="http://archive.apache.org/">
+    <archive.apache.org href="https://archive.apache.org/">
       <archive-xerces href="dist/xerces/"/>
       <archive-xml href="dist/xml/"/>
     </archive.apache.org>
