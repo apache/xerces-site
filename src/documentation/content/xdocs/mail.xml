@@ -80,15 +80,12 @@
         Archives of all public mailing lists can be found here:
       </p>
       <ul>
-        <li><a class="fork" href="http://mail-archives.apache.org/mod_mbox/">http://mail-archives.apache.org/mod_mbox/</a> (mod_mbox archives)</li>
-        <li><a class="fork" href="http://xerces.apache.org/mail/">http://xerces.apache.org/mail/</a> (gzipped mbox files)</li>
+        <li><a class="fork" href="https://mail-archives.apache.org/mod_mbox/">https://mail-archives.apache.org/mod_mbox/</a> (mod_mbox archives)</li>
+        <li><a class="fork" href="https://xerces.apache.org/mail/">https://xerces.apache.org/mail/</a> (gzipped mbox files)</li>
         <li>
           Some lists are also available from 
-          <a class="fork" href="http://marc.info/">http://marc.info/</a>,
-          <a class="fork" href="http://www.mail-archive.com/">The Mail Archive</a>,
-          <a class="fork" href="http://www.gmane.com/">GMANE</a>,
-          <a class="fork" href="http://www.nabble.com/Xml-Graphics-f307.html">Nabble</a> and
-          <a class="fork" href="http://xerces.markmail.org/">MarkMail</a>.
+          <a class="fork" href="https://marc.info/">https://marc.info/</a> and
+          <a class="fork" href="https://www.mail-archive.com/">The Mail Archive</a>.
         </li>
       </ul>
     </section>
@@ -106,9 +103,8 @@
       </p>
       <p><strong>Archives:</strong></p>
       <ul>
-        <li><a class="fork" href="http://mail-archives.apache.org/mod_mbox/xerces-general/">http://mail-archives.apache.org/mod_mbox/xerces-general/</a> (mod_mbox archives)</li>
-        <li><a class="fork" href="http://xerces.apache.org/mail/general/">http://xerces.apache.org/mail/general/</a> (gzipped mbox files)</li>
-        <li><a class="fork" href="http://xerces-general.markmail.org/">http://xerces-general.markmail.org/</a> (MarkMail archives)</li>
+        <li><a class="fork" href="https://mail-archives.apache.org/mod_mbox/xerces-general/">https://mail-archives.apache.org/mod_mbox/xerces-general/</a> (mod_mbox archives)</li>
+        <li><a class="fork" href="https://xerces.apache.org/mail/general/">https://xerces.apache.org/mail/general/</a> (gzipped mbox files)</li>
       </ul>
     </section>
     <section id="xerces-c-user">
@@ -124,9 +120,8 @@
       </p>
       <p><strong>Archives:</strong></p>
       <ul>
-        <li><a class="fork" href="http://mail-archives.apache.org/mod_mbox/xerces-c-users/">http://mail-archives.apache.org/mod_mbox/xerces-c-users/</a> (mod_mbox archives)</li>
-        <li><a class="fork" href="http://xerces.apache.org/mail/c-users/">http://xerces.apache.org/mail/c-users/</a> (gzipped mbox files)</li>
-        <li><a class="fork" href="http://xerces-c-users.markmail.org/">http://xerces-c-users.markmail.org/</a> (MarkMail archives)</li>
+        <li><a class="fork" href="https://mail-archives.apache.org/mod_mbox/xerces-c-users/">https://mail-archives.apache.org/mod_mbox/xerces-c-users/</a> (mod_mbox archives)</li>
+        <li><a class="fork" href="https://xerces.apache.org/mail/c-users/">https://xerces.apache.org/mail/c-users/</a> (gzipped mbox files)</li>
       </ul>
     </section>
     <section id="xerces-c-dev">
@@ -144,9 +139,8 @@
       </p>
       <p><strong>Archives:</strong></p>
       <ul>
-        <li><a class="fork" href="http://mail-archives.apache.org/mod_mbox/xerces-c-dev/">http://mail-archives.apache.org/mod_mbox/xerces-c-dev/</a> (mod_mbox archives)</li>
-        <li><a class="fork" href="http://xerces.apache.org/mail/c-dev/">http://xerces.apache.org/mail/c-dev/</a> (gzipped mbox files)</li>
-        <li><a class="fork" href="http://xerces-c-dev.markmail.org/">http://xerces-c-dev.markmail.org/</a> (MarkMail archives)</li>
+        <li><a class="fork" href="https://mail-archives.apache.org/mod_mbox/xerces-c-dev/">https://mail-archives.apache.org/mod_mbox/xerces-c-dev/</a> (mod_mbox archives)</li>
+        <li><a class="fork" href="https://xerces.apache.org/mail/c-dev/">https://xerces.apache.org/mail/c-dev/</a> (gzipped mbox files)</li>
       </ul>
     </section>
     <section id="xerces-j-user">
@@ -162,9 +156,8 @@
       </p>
       <p><strong>Archives:</strong></p>
       <ul>
-        <li><a class="fork" href="http://mail-archives.apache.org/mod_mbox/xerces-j-users/">http://mail-archives.apache.org/mod_mbox/xerces-j-users/</a> (mod_mbox archives)</li>
-        <li><a class="fork" href="http://xerces.apache.org/mail/j-users/">http://xerces.apache.org/mail/j-users/</a> (gzipped mbox files)</li>
-        <li><a class="fork" href="http://xerces-j-users.markmail.org/">http://xerces-j-users.markmail.org/</a> (MarkMail archives)</li>
+        <li><a class="fork" href="https://mail-archives.apache.org/mod_mbox/xerces-j-users/">https://mail-archives.apache.org/mod_mbox/xerces-j-users/</a> (mod_mbox archives)</li>
+        <li><a class="fork" href="https://xerces.apache.org/mail/j-users/">https://xerces.apache.org/mail/j-users/</a> (gzipped mbox files)</li>
       </ul>
     </section>
     <section id="xerces-j-dev">
@@ -180,9 +173,8 @@
       </p>
       <p><strong>Archives:</strong></p>
       <ul>
-        <li><a class="fork" href="http://mail-archives.apache.org/mod_mbox/xerces-j-dev/">http://mail-archives.apache.org/mod_mbox/xerces-j-dev/</a> (mod_mbox archives)</li>
-        <li><a class="fork" href="http://xerces.apache.org/mail/j-dev/">http://xerces.apache.org/mail/j-dev/</a> (gzipped mbox files)</li>
-        <li><a class="fork" href="http://xerces-j-dev.markmail.org/">http://xerces-j-dev.markmail.org/</a> (MarkMail archives)</li>
+        <li><a class="fork" href="https://mail-archives.apache.org/mod_mbox/xerces-j-dev/">https://mail-archives.apache.org/mod_mbox/xerces-j-dev/</a> (mod_mbox archives)</li>
+        <li><a class="fork" href="https://xerces.apache.org/mail/j-dev/">https://xerces.apache.org/mail/j-dev/</a> (gzipped mbox files)</li>
       </ul>
     </section>
     <section id="xerces-p-dev">
@@ -198,9 +190,8 @@
       </p>
       <p><strong>Archives:</strong></p>
       <ul>
-        <li><a class="fork" href="http://mail-archives.apache.org/mod_mbox/xerces-p-dev/">http://mail-archives.apache.org/mod_mbox/xerces-p-dev/</a> (mod_mbox archives)</li>
-        <li><a class="fork" href="http://xerces.apache.org/mail/p-dev/">http://xerces.apache.org/mail/p-dev/</a> (gzipped mbox files)</li>
-        <li><a class="fork" href="http://xerces-p-dev.markmail.org/">http://xerces-p-dev.markmail.org/</a> (MarkMail archives)</li>
+        <li><a class="fork" href="https://mail-archives.apache.org/mod_mbox/xerces-p-dev/">https://mail-archives.apache.org/mod_mbox/xerces-p-dev/</a> (mod_mbox archives)</li>
+        <li><a class="fork" href="https://xerces.apache.org/mail/p-dev/">https://xerces.apache.org/mail/p-dev/</a> (gzipped mbox files)</li>
       </ul>
     </section>
     <section id="xerces-commits">
@@ -217,9 +208,8 @@
       </p>
       <p><strong>Archives:</strong></p>
       <ul>
-        <li><a class="fork" href="http://mail-archives.apache.org/mod_mbox/xerces-commits/">http://mail-archives.apache.org/mod_mbox/xerces-commits/</a> (mod_mbox archives)</li>
-        <li><a class="fork" href="http://xerces.apache.org/mail/commits/">http://xerces.apache.org/mail/commits/</a> (gzipped mbox files)</li>
-        <li><a class="fork" href="http://xerces-commits.markmail.org/">http://xerces-commits.markmail.org/</a> (MarkMail archives)</li>
+        <li><a class="fork" href="https://mail-archives.apache.org/mod_mbox/xerces-commits/">https://mail-archives.apache.org/mod_mbox/xerces-commits/</a> (mod_mbox archives)</li>
+        <li><a class="fork" href="https://xerces.apache.org/mail/commits/">https://xerces.apache.org/mail/commits/</a> (gzipped mbox files)</li>
       </ul>
     </section>
     <section id="xml-commons-dev">
@@ -235,9 +225,8 @@
 		  </p>
 		  <p><strong>Archives:</strong></p>
       <ul>
-        <li><a class="fork" href="http://mail-archives.apache.org/mod_mbox/xerces-xml-commons-dev/">http://mail-archives.apache.org/mod_mbox/xerces-xml-commons-dev/</a> (mod_mbox archives)</li>
-        <li><a class="fork" href="http://xerces.apache.org/mail/xml-commons-dev/">http://xerces.apache.org/mail/xml-commons-dev/</a> (gzipped mbox files)</li>
-        <li><a class="fork" href="http://xml-commons-dev.markmail.org/">http://xml-commons-dev.markmail.org/</a> (MarkMail archives)</li>
+        <li><a class="fork" href="https://mail-archives.apache.org/mod_mbox/xerces-xml-commons-dev/">https://mail-archives.apache.org/mod_mbox/xerces-xml-commons-dev/</a> (mod_mbox archives)</li>
+        <li><a class="fork" href="https://xerces.apache.org/mail/xml-commons-dev/">https://xerces.apache.org/mail/xml-commons-dev/</a> (gzipped mbox files)</li>
       </ul>
 	  </section>
     <section id="xml-commons-commits">
@@ -253,9 +242,8 @@
 		  </p>
 		  <p><strong>Archives:</strong></p>
       <ul>
-        <li><a class="fork" href="http://mail-archives.apache.org/mod_mbox/xml-commons-cvs/">http://mail-archives.apache.org/mod_mbox/xml-commons-cvs/</a> (mod_mbox archives)</li>
-        <li><a class="fork" href="http://xml.apache.org/mail/commons-cvs/">http://xml.apache.org/mail/commons-cvs/</a> (gzipped mbox files)</li>
-        <li><a class="fork" href="http://xml-commons-cvs.markmail.org/">http://xml-commons-cvs.markmail.org/</a> (MarkMail archives)</li>
+        <li><a class="fork" href="https://mail-archives.apache.org/mod_mbox/xml-commons-cvs/">https://mail-archives.apache.org/mod_mbox/xml-commons-cvs/</a> (mod_mbox archives)</li>
+        <li><a class="fork" href="https://xml.apache.org/mail/commons-cvs/">https://xml.apache.org/mail/commons-cvs/</a> (gzipped mbox files)</li>
       </ul>
 	  </section>
   </body>

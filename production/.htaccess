@@ -1,3 +1,3 @@
 # Redirects to Xerces TLP download page
-Redirect permanent /xerces2-j/download.cgi http://xerces.apache.org/mirrors.cgi
-Redirect permanent /xerces-p/download.html http://xerces.apache.org/mirrors.cgi
+Redirect permanent /xerces2-j/download.cgi https://xerces.apache.org/mirrors.cgi
+Redirect permanent /xerces-p/download.html https://xerces.apache.org/mirrors.cgi

@@ -38,13 +38,13 @@
       </p>
       <ul>
         <li>
-          <a href="http://svnbook.red-bean.com/">Version Control with Subversion</a>
+          <a href="https://svnbook.red-bean.com/">Version Control with Subversion</a>
           <br/>
           Written by Ben Collins-Sussman, Brian W. Fitzpatrick and C. Michael Pilato, this book 
                     is the main manual for Subversion. 
         </li>
         <li>
-          <a href="http://www.apache.org/dev/version-control.html#anon-svn">Apache guidance for Subversion</a>
+          <a href="https://www.apache.org/dev/version-control.html#anon-svn">Apache guidance for Subversion</a>
           <br/>
           The Apache Guidelines for using Subversion. You should be familiar with them.
         </li>
@@ -84,27 +84,27 @@
       <ul>
 	      <li><strong>W3C XML Core</strong>:
 	      <ul>
-		      <li><a href="http://www.w3.org/TR/REC-xml/">XML 1.0</a></li>
-		      <li><a href="http://www.w3.org/TR/xml11/">XML 1.1</a></li>
-		      <li><a href="http://www.w3.org/TR/REC-xml-names/">Namespaces in XML 1.0</a></li>
-		      <li><a href="http://www.w3.org/TR/xml-names11/">Namespaces in XML 1.1</a></li>
-		      <li><a href="http://www.w3.org/TR/xml-infoset/">XML Information Set</a></li>
-		      <li><a href="http://www.w3.org/TR/xinclude/">XInclude 1.0</a></li>
+		      <li><a href="https://www.w3.org/TR/REC-xml/">XML 1.0</a></li>
+		      <li><a href="https://www.w3.org/TR/xml11/">XML 1.1</a></li>
+		      <li><a href="https://www.w3.org/TR/REC-xml-names/">Namespaces in XML 1.0</a></li>
+		      <li><a href="https://www.w3.org/TR/xml-names11/">Namespaces in XML 1.1</a></li>
+		      <li><a href="https://www.w3.org/TR/xml-infoset/">XML Information Set</a></li>
+		      <li><a href="https://www.w3.org/TR/xinclude/">XInclude 1.0</a></li>
 	      </ul>
 	      </li>
 	      <li><strong>W3C XML Schema</strong>:
 	      <ul>
-		      <li><a href="http://www.w3.org/TR/xmlschema-0/">XML Schema 1.0 Part 0: Primer</a></li>
-		      <li><a href="http://www.w3.org/TR/xmlschema-1/">XML Schema 1.0 Part 1: Structures</a></li>
-		      <li><a href="http://www.w3.org/TR/xmlschema-2/">XML Schema 1.0 Part 2: Datatypes</a></li>
-              <li><a href="http://www.w3.org/TR/xmlschema11-1/">XML Schema 1.1 Part 1: Structures</a></li>
-              <li><a href="http://www.w3.org/TR/xmlschema11-2/">XML Schema 1.1 Part 2: Datatypes</a></li>
+		      <li><a href="https://www.w3.org/TR/xmlschema-0/">XML Schema 1.0 Part 0: Primer</a></li>
+		      <li><a href="https://www.w3.org/TR/xmlschema-1/">XML Schema 1.0 Part 1: Structures</a></li>
+		      <li><a href="https://www.w3.org/TR/xmlschema-2/">XML Schema 1.0 Part 2: Datatypes</a></li>
+              <li><a href="https://www.w3.org/TR/xmlschema11-1/">XML Schema 1.1 Part 1: Structures</a></li>
+              <li><a href="https://www.w3.org/TR/xmlschema11-2/">XML Schema 1.1 Part 2: Datatypes</a></li>
 	      </ul>
 	      </li>
-	      <li><strong>W3C DOM</strong>: <a href="http://www.w3.org/DOM/DOMTR">DOM L1, L2 and L3 specifications</a></li>
+	      <li><strong>W3C DOM</strong>: <a href="https://www.w3.org/DOM/DOMTR">DOM L1, L2 and L3 specifications</a></li>
 	      <li><strong>SAX</strong>: <a href="http://www.saxproject.org/">Simple API for XML (SAX)</a></li>
-	      <li><strong>JAXP (JSR 206)</strong>: <a href="http://www.jcp.org/en/jsr/detail?id=206">Java API for XML Processing (JAXP)</a></li>
-	      <li><strong>StAX (JSR 173)</strong>: <a href="http://www.jcp.org/en/jsr/detail?id=173">Streaming API for XML (StAX)</a></li>
+	      <li><strong>JAXP (JSR 206)</strong>: <a href="https://www.jcp.org/en/jsr/detail?id=206">Java API for XML Processing (JAXP)</a></li>
+	      <li><strong>StAX (JSR 173)</strong>: <a href="https://www.jcp.org/en/jsr/detail?id=173">Streaming API for XML (StAX)</a></li>
       </ul>
     </section>
   </body>

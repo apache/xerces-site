@@ -180,7 +180,7 @@ a) Accepting new subproject proposals, voting on these
    proposals and creating the
    subproject (see SUBPROJECTS below).  This is done in collaboration
    with the Incubator (see 
-   <a href='http://incubator.apache.org'>http://incubator.apache.org</a>).
+   <a href='https://incubator.apache.org'>https://incubator.apache.org</a>).
 
 </p>
 <p>
@@ -226,8 +226,8 @@ majority vote of PMC members.
 </p><p>
 5.7 Upon agreement by the Apache Board, the recommended Chairperson will, 
 if they are not already, be appointed an officer of the corporation. 
-See <a href='http://www.apache.org/foundation/bylaws.html'>
-http://www.apache.org/foundation/bylaws.html</a> for more information.
+See <a href='https://www.apache.org/foundation/bylaws.html'>
+https://www.apache.org/foundation/bylaws.html</a> for more information.
 </p><p>
 5.8 In the unlikely event that a member of the PMC becomes disruptive to
 the process, ceases to make codebase contributions for an extended 
@@ -274,12 +274,12 @@ to contribute a new feature to Xerces must either sign:
 </p><p>
 a) If contributing as an individual, sign the "Individual 
    Contributor License Agreement (CLA)" 
-   (<a href='http://www.apache.org/licenses/icla.txt'>http://www.apache.org/licenses/icla.txt</a>)
+   (<a href='https://www.apache.org/licenses/icla.txt'>https://www.apache.org/licenses/icla.txt</a>)
    and file a copy with the Secretary of the Corporation; or 
 </p><p>
 b) If making the contribution as part of their employment
    responsibilities, sign the "Corporate CLA (CCLA)", 
-   (<a href='http://www.apache.org/licenses/cla-corporate.txt'>http://www.apache.org/licenses/cla-corporate.txt</a>)
+   (<a href='https://www.apache.org/licenses/cla-corporate.txt'>https://www.apache.org/licenses/cla-corporate.txt</a>)
    and file a copy with the Secretary of the Corporation.
 
 </p><p>
@@ -295,7 +295,7 @@ b) Are you the author of the code being contributed?
 </p><p>
 c) Do you have the right to grant the copyright and patent 
    licenses for the contribution that are set forth in the ASF v.2.0 
-   license (<a href='http://www.apache.org/licenses/LICENSE-2.0'>http://www.apache.org/licenses/LICENSE-2.0</a>)?
+   license (<a href='https://www.apache.org/licenses/LICENSE-2.0'>https://www.apache.org/licenses/LICENSE-2.0</a>)?
 </p><p>
 d) Does your employer have any rights to code that you have 
    written, for example, through your contract for employment?  If 
@@ -381,7 +381,7 @@ b) Subproject Source Repositories -- These are several repositories
    subprojects.  
 
 </p><p>
-c) Website -- A <a href='http://xerces.apache.org'>xerces.apache.org</a>
+c) Website -- A <a href='https://xerces.apache.org'>xerces.apache.org</a>
    website will contain information about
    the Apache Xerces project, including documentation, downloads of
    releases, and this charter. Each subproject will have its own website
@@ -411,7 +411,7 @@ devoted mailing
 <p>
 10.1 All contributions to the Apache Xerces project adhere to the 
 Apache Software Foundation License, v.2.0 
-(<a href='http://www.apache.org/licenses/LICENSE-2.0'>http://www.apache.org/licenses/LICENSE-2.0</a>)?
+(<a href='https://www.apache.org/licenses/LICENSE-2.0'>https://www.apache.org/licenses/LICENSE-2.0</a>)?
 All further contributions must be made under the
 same terms. 
 

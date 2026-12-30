@@ -77,7 +77,7 @@ which will be used to configure the chosen Forrest skin.
        default skin: renders it at the top-left corner -->
   <group-name>xerces.apache.org</group-name>
   <group-description>The Apache Xerces Project is responsible for software licensed to the Apache Software Foundation intended for the creation and maintenance of XML parsers and related software components.</group-description>
-  <group-url>http://xerces.apache.org/</group-url>
+  <group-url>https://xerces.apache.org/</group-url>
   <!-- Alternative static image: -->
   <group-logo>images/apache-xerces.png</group-logo>
 
@@ -92,7 +92,7 @@ which will be used to configure the chosen Forrest skin.
   <!-- The following are used to construct a copyright statement -->
   <year>1999-2016</year>
   <vendor>The Apache Software Foundation.</vendor>
-  <copyright-link>http://www.apache.org/licenses/</copyright-link>
+  <copyright-link>https://www.apache.org/licenses/</copyright-link>
   
   <!-- Optional text trademark statement below the copyright statement -->
   <trademark-statement>
@@ -108,9 +108,9 @@ which will be used to configure the chosen Forrest skin.
     For some skins just set the attributes to blank.
   -->
   <trail location="alt">
-    <link1 name="apache.org" href="http://www.apache.org/"/>
-    <link2 name="XML Federation" href="http://xml.apache.org/"/>
-    <link3 name="xerces.apache.org" href="http://xerces.apache.org/"/>
+    <link1 name="apache.org" href="https://www.apache.org/"/>
+    <link2 name="XML Federation" href="https://xml.apache.org/"/>
+    <link3 name="xerces.apache.org" href="https://xerces.apache.org/"/>
   </trail>
 
   <!-- Configure the TOC, i.e. the Table of Contents.
@@ -350,15 +350,15 @@ which will be used to configure the chosen Forrest skin.
   <credits>
     <credit box-location="alt">
       <name>Built with Apache Forrest</name>
-      <url>http://forrest.apache.org/</url>
+      <url>https://forrest.apache.org/</url>
       <image>images/built-with-forrest-button.png</image>
       <width>88</width>
       <height>31</height>
     </credit>
     <credit box-location="alt2">
       <name>ApacheCon</name>
-      <url>http://www.apache.org/events/current-event.html</url>
-      <image>http://www.apache.org/events/current-event-125x125.png</image>
+      <url>https://www.apache.org/events/current-event.html</url>
+      <image>https://www.apache.org/events/current-event-125x125.png</image>
       <width>125</width>
       <height>125</height>
     </credit>
@@ -368,7 +368,7 @@ which will be used to configure the chosen Forrest skin.
     <!--
     <credit role="pdf">
       <name>Built with Apache Forrest</name>
-      <url>http://forrest.apache.org/</url>
+      <url>https://forrest.apache.org/</url>
     </credit>
     -->
   </credits>
