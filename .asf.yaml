@@ -1,3 +1,4 @@
 github:
   features:
     issues: true
+    projects: false
